@@ -55,7 +55,6 @@ strong{color:var(--ink)}
 .ic.fill{fill:currentColor;stroke:none}
 .ic-lg{width:26px;height:26px}
 .num{font-variant-numeric:tabular-nums}
-/* скролбари у власній палітрі */
 *{scrollbar-width:thin;scrollbar-color:#0057B7 #EFF6FF}
 ::-webkit-scrollbar{width:12px;height:12px}
 ::-webkit-scrollbar-track{background:#EFF6FF;border-radius:8px}
@@ -74,11 +73,9 @@ strong{color:var(--ink)}
 .btn-ghost:hover{border-color:var(--sky);background:var(--bg2);transform:translateY(-2px)}
 .btn-danger{background:linear-gradient(135deg,#DC2626,#EA580C);color:#fff;box-shadow:0 6px 18px rgba(220,38,38,.3)}
 .btn-danger:hover{filter:brightness(1.08);transform:translateY(-2px)}
-.btn-soft{background:var(--blue-tint);color:var(--blue-deep)}
-.btn-soft:hover{background:#D3E5FF}
 .btn-sm{padding:8px 14px;font-size:13.5px;min-height:38px;border-radius:10px;gap:7px}
 .btn-sm .ic{width:16px;height:16px}
-.btn[disabled]{opacity:.55;pointer-events:none}
+.btn[disabled]{opacity:.5;pointer-events:none}
 .chip{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;font-size:12.5px;font-weight:700;line-height:1.3;white-space:nowrap}
 .chip .ic{width:14px;height:14px}
 .tag{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:7px}
@@ -138,7 +135,6 @@ strong{color:var(--ink)}
 .hero-steps a{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line-blue);border-radius:999px;padding:8px 15px 8px 8px;font-size:13px;font-weight:700;color:var(--ink2);box-shadow:var(--sh-sm);transition:transform .15s,border-color .15s}
 .hero-steps a:hover{transform:translateY(-2px);border-color:var(--sky);color:var(--blue-deep)}
 .hero-steps a i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--grad-blue);color:#fff;display:grid;place-items:center;font-size:12.5px;font-weight:800}
-/* права колонка героя */
 .hero-side{display:flex;flex-direction:column;gap:16px}
 .author-card{background:#fff;border:1px solid var(--line-blue);border-radius:var(--r-lg);padding:22px;box-shadow:var(--sh-md);position:relative;overflow:hidden;animation:bob 7s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
@@ -160,7 +156,6 @@ strong{color:var(--ink)}
 .stat-tile b{display:block;font-size:26px;font-weight:800;color:var(--blue-deep);letter-spacing:-.02em}
 .stat-tile b em{font-style:normal;color:var(--amber)}
 .stat-tile span{font-size:12.5px;color:var(--muted);font-weight:600;line-height:1.35;display:block;margin-top:2px}
-/* орнамент */
 .ornament{height:17px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Cpath d='M24 3l9 9-9 9-9-9z' fill='%230057B7'/%3E%3Cpath d='M24 8l4 4-4 4-4-4z' fill='%23FFD700'/%3E%3Cpath d='M4 8l4 4-4 4-4-4z' fill='%23F59E0B'/%3E%3Cpath d='M44 8l4 4-4 4-4-4z' fill='%23F59E0B'/%3E%3Cpath d='M12 10v4M10 12h4M36 10v4M34 12h4' stroke='%231E40AF' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x center/auto 100%;opacity:.6}
 /* ============ СЕКЦІЇ ============ */
 section.block{padding:74px 0;position:relative}
@@ -172,21 +167,21 @@ section.block.warm{background:linear-gradient(180deg,#FFFDF4,#F8FAFC)}
 .kicker .ic{width:15px;height:15px}
 .sec-title{font-size:clamp(1.5rem,2.8vw,2.15rem);font-weight:800}
 .sec-title .dot{color:var(--amber)}
-.sec-lead{margin-top:12px;color:var(--muted);font-size:15.5px;max-width:760px}
+.sec-lead{margin-top:12px;color:var(--muted);font-size:15.5px;max-width:780px}
 .card{background:var(--surface);border:1px solid var(--line-blue);border-radius:var(--r-md);box-shadow:var(--sh-sm)}
 [data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease;transition-delay:var(--d,0ms)}
 [data-reveal].in{opacity:1;transform:none}
 .anim-in{animation:fadeUp .4s ease both;animation-delay:var(--d,0ms)}
 @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 @keyframes pop{0%{transform:scale(.5)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
-/* ============ БЛОК 1: МОДЕЛЬ ============ */
+/* ============ БЛОК 1 ============ */
 .model-grid{display:grid;grid-template-columns:400px 1fr;gap:30px;align-items:start}
 .triad-card{padding:24px;position:sticky;top:calc(var(--nav-h) + 20px)}
 .triad-card h3{font-size:15px;display:flex;align-items:center;gap:9px;margin-bottom:6px}
 .triad-card h3 .ic{color:var(--amber)}
 .triad-hint{font-size:12.5px;color:var(--muted);margin-bottom:8px}
 .triad-svg{width:100%;height:auto}
-.triad-svg .lobe{cursor:pointer;transition:opacity .25s,transform .25s;transform-origin:center;transform-box:fill-box}
+.triad-svg .lobe{cursor:pointer;transition:opacity .25s}
 .triad-svg .lobe:hover{opacity:.95}
 .triad-svg .lobe.dim{opacity:.32}
 .triad-svg text{font-family:var(--font);pointer-events:none}
@@ -222,9 +217,11 @@ section.block.warm{background:linear-gradient(180deg,#FFFDF4,#F8FAFC)}
 .filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:20px}
 .f-chip{padding:9px 16px;border-radius:999px;background:#fff;border:1.5px solid var(--line-blue);font-weight:700;font-size:13.5px;color:var(--ink2);transition:all .15s;display:inline-flex;align-items:center;gap:7px;min-height:40px}
 .f-chip i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.f-chip b{font-size:11.5px;background:var(--surface2);color:var(--muted);padding:1px 7px;border-radius:999px}
 .f-chip:hover{border-color:var(--sky);transform:translateY(-1px)}
 .f-chip.on{background:var(--grad-blue);color:#fff;border-color:transparent;box-shadow:0 5px 14px rgba(0,87,183,.3)}
 .f-chip.on i{background:#FFD700!important}
+.f-chip.on b{background:rgba(255,255,255,.22);color:#fff}
 .seg{display:inline-flex;background:#fff;border:1.5px solid var(--line-blue);border-radius:12px;padding:4px;gap:3px}
 .seg button{padding:8px 15px;border-radius:9px;font-weight:700;font-size:13px;color:var(--muted);transition:all .15s;display:inline-flex;align-items:center;gap:7px;min-height:36px}
 .seg button .ic{width:15px;height:15px}
@@ -253,7 +250,6 @@ section.block.warm{background:linear-gradient(180deg,#FFFDF4,#F8FAFC)}
 .brief-war ul{list-style:none;display:grid;gap:6px}
 .brief-war li{font-size:12.6px;color:#6B4E00;display:flex;gap:8px}
 .brief-war li::before{content:"▸";color:var(--amber);font-weight:800}
-/* чек-листи */
 .chk-zone{margin-top:44px}
 .chk-zone-head{display:flex;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
 .chk-zone-head h3{font-size:19px;display:flex;align-items:center;gap:10px}
@@ -275,9 +271,8 @@ section.block.warm{background:linear-gradient(180deg,#FFFDF4,#F8FAFC)}
 .chk-progress span{font-size:11.5px;font-weight:700;color:var(--muted);display:block;margin-top:5px}
 .chk-done-badge{display:none;align-items:center;gap:6px;background:var(--green-tint);color:var(--green-deep);font-size:12px;font-weight:800;padding:5px 11px;border-radius:999px}
 .chk-panel.done .chk-done-badge{display:inline-flex;animation:pop .3s ease}
-.chk-steps{list-style:none;display:grid;gap:2px;position:relative}
-.chk-step{position:relative}
-.chk-step label{display:flex;gap:12px;padding:10px 10px;border-radius:11px;cursor:pointer;transition:background .15s;align-items:flex-start}
+.chk-steps{list-style:none;display:grid;gap:2px}
+.chk-step label{display:flex;gap:12px;padding:10px;border-radius:11px;cursor:pointer;transition:background .15s;align-items:flex-start}
 .chk-step label:hover{background:var(--bg2)}
 .chk-step input{position:absolute;opacity:0;width:1px;height:1px}
 .chk-box{width:24px;height:24px;flex:none;border-radius:8px;border:2px solid #B6C6E3;background:#fff;display:grid;place-items:center;margin-top:1px;transition:all .18s;color:#fff}
@@ -295,7 +290,7 @@ section.block.warm{background:linear-gradient(180deg,#FFFDF4,#F8FAFC)}
 .chk-step.checked .chk-txt span{opacity:.65}
 .chk-note{margin-top:12px;font-size:12px;color:var(--muted);display:flex;gap:8px;align-items:flex-start;background:var(--surface2);padding:10px 12px;border-radius:10px}
 .chk-note .ic{width:15px;height:15px;color:var(--info);margin-top:1px}
-/* ============ БЛОК 3: ТРЕНАЖЕР ============ */
+/* ============ БЛОК 3 ============ */
 .sim-status{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:18px 22px;margin-bottom:24px;background:linear-gradient(135deg,#fff,#F3F8FF)}
 .sim-status .ss-label{font-size:13px;font-weight:700;color:var(--ink2)}
 .sim-status .ss-label b{color:var(--blue-deep);font-size:17px}
@@ -309,7 +304,6 @@ section.block.warm{background:linear-gradient(180deg,#FFFDF4,#F8FAFC)}
 .case-top{display:flex;align-items:center;gap:12px}
 .case-ic{width:50px;height:50px;flex:none;border-radius:14px;display:grid;place-items:center}
 .case-ic .ic{width:26px;height:26px}
-.case-top .tag{flex:none}
 .case-num{margin-left:auto;font-size:34px;font-weight:800;color:transparent;-webkit-text-stroke:1.3px rgba(30,64,175,.22);line-height:1}
 .case-card h3{font-size:16.5px;line-height:1.3}
 .case-card>p{font-size:13px;color:var(--muted);flex:1}
@@ -320,7 +314,6 @@ section.block.warm{background:linear-gradient(180deg,#FFFDF4,#F8FAFC)}
 .case-best{font-weight:800;color:var(--blue-deep)}
 .case-foot{display:flex;gap:8px;align-items:center}
 .case-foot .btn{flex:1}
-/* раннер */
 .runner{display:none}
 .runner.on{display:block;animation:fadeUp .35s ease}
 .runner-card{padding:26px;max-width:860px;margin:0 auto}
@@ -354,12 +347,10 @@ section.block.warm{background:linear-gradient(180deg,#FFFDF4,#F8FAFC)}
 .opts.answered .opt-mark{opacity:1}
 .opt.correct{border-color:#86EFAC;background:#F0FDF4;box-shadow:0 0 0 3px rgba(22,163,74,.1)}
 .opt.correct .opt-letter{background:var(--green);color:#fff}
-.opt.correct .opt-mark{color:var(--green)}
-.opt.correct .opt-why{color:var(--green-deep)}
+.opt.correct .opt-mark,.opt.correct .opt-why{color:var(--green-deep)}
 .opt.wrong{border-color:#FCA5A5;background:#FEF2F2}
 .opt.wrong .opt-letter{background:var(--red);color:#fff}
-.opt.wrong .opt-mark{color:var(--red)}
-.opt.wrong .opt-why{color:var(--red-deep)}
+.opt.wrong .opt-mark,.opt.wrong .opt-why{color:var(--red-deep)}
 .opt.dim{opacity:.62}
 .verdict{margin-top:16px;border-radius:13px;padding:16px 18px;display:none;animation:fadeUp .3s ease}
 .verdict.show{display:block}
@@ -376,13 +367,12 @@ section.block.warm{background:linear-gradient(180deg,#FFFDF4,#F8FAFC)}
 .verdict p{font-size:13.8px;color:var(--ink2)}
 .run-next{margin-top:16px;display:none;justify-content:flex-end}
 .run-next.show{display:flex}
-/* підсумок */
 .summary{text-align:center;padding:10px 0 4px}
 .ring-wrap{position:relative;width:150px;height:150px;margin:0 auto 14px}
 .ring-wrap svg{transform:rotate(-90deg)}
 .ring-bg{stroke:var(--surface2)}
 .ring-val{transition:stroke-dashoffset .9s cubic-bezier(.22,1,.36,1)}
-.ring-num{position:absolute;inset:0;display:grid;place-items:center;flex-direction:column}
+.ring-num{position:absolute;inset:0;display:grid;place-items:center}
 .ring-num b{font-size:34px;font-weight:800;color:var(--blue-ink);line-height:1}
 .ring-num span{font-size:12px;color:var(--muted);font-weight:700}
 .sum-rate{font-size:18px;font-weight:800;margin-bottom:4px}
@@ -397,7 +387,7 @@ section.block.warm{background:linear-gradient(180deg,#FFFDF4,#F8FAFC)}
 .sum-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 .sim-note{margin-top:20px;font-size:12.5px;color:var(--muted);display:flex;gap:9px;align-items:flex-start;max-width:860px}
 .sim-note .ic{width:16px;height:16px;color:var(--info);margin-top:2px;flex:none}
-/* ============ БЛОК 4: ДОВІДНИК ============ */
+/* ============ БЛОК 4 ============ */
 .ref-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:15px}
 .ref-card{padding:18px;text-align:center;cursor:pointer;transition:transform .18s,box-shadow .18s,border-color .18s;display:flex;flex-direction:column;gap:10px;align-items:center;border-width:1.5px}
 .ref-card:hover{transform:translateY(-4px);box-shadow:var(--sh-md);border-color:var(--sky)}
@@ -409,43 +399,75 @@ section.block.warm{background:linear-gradient(180deg,#FFFDF4,#F8FAFC)}
 .ref-hint .ic{width:13px;height:13px;color:var(--amber)}
 .ref-empty{padding:40px;text-align:center;color:var(--muted);font-weight:600;display:none}
 /* ============ БЛОК 5 ============ */
-.res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-bottom:44px}
-.res-card{overflow:hidden;cursor:pointer;transition:transform .18s,box-shadow .18s;display:flex;flex-direction:column;text-align:left;padding:0}
-.res-card:hover{transform:translateY(-4px);box-shadow:var(--sh-md)}
-.res-cover{height:104px;display:grid;place-items:center;position:relative;overflow:hidden}
+.res-toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
+.res-toolbar .chip{background:#fff;border:1px solid var(--line-blue);color:var(--ink2);box-shadow:var(--sh-sm)}
+.res-toolbar .chip .ic{color:var(--blue)}
+.res-toolbar .spacer{flex:1}
+.res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:44px}
+.res-card{overflow:hidden;display:flex;flex-direction:column;text-align:left;padding:0;transition:transform .18s,box-shadow .18s,border-color .18s}
+.res-card:hover{transform:translateY(-4px);box-shadow:var(--sh-md);border-color:#BBD6FF}
+.res-cover{height:96px;display:grid;place-items:center;position:relative;overflow:hidden}
 .res-cover::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Cpath d='M24 6l6 6-6 6-6-6z' fill='%23ffffff' opacity='0.14'/%3E%3C/svg%3E") repeat}
-.res-cover .ic{width:44px;height:44px;color:#fff;position:relative;z-index:1;filter:drop-shadow(0 4px 8px rgba(0,0,0,.25))}
-.res-cover .tag{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.92);z-index:1}
-.res-body{padding:17px 18px 18px;display:flex;flex-direction:column;gap:9px;flex:1}
-.res-body h3{font-size:15.5px;line-height:1.3}
-.res-body p{font-size:12.8px;color:var(--muted);flex:1}
-.res-foot{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:800;color:var(--blue-deep)}
-.res-foot .ic{width:15px;height:15px;color:var(--amber)}
-.res-status{margin-left:auto;font-size:10.5px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--green-tint);color:var(--green-deep)}
+.res-cover .ic{width:40px;height:40px;color:#fff;position:relative;z-index:1;filter:drop-shadow(0 4px 8px rgba(0,0,0,.28))}
+.res-cover .tag{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.93);z-index:1;font-size:10px}
+.res-num{position:absolute;top:9px;right:10px;z-index:1;width:28px;height:28px;border-radius:9px;background:rgba(255,255,255,.94);color:var(--blue-deep);font-weight:800;font-size:13px;display:grid;place-items:center;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.res-num .ic{width:16px;height:16px;filter:none;color:var(--blue-deep)}
+.res-body{padding:16px 17px 17px;display:flex;flex-direction:column;gap:10px;flex:1}
+.res-body h3{font-size:15px;line-height:1.32}
+.res-body>p{font-size:12.7px;color:var(--muted);flex:1}
+.res-url{font-size:10.8px;color:var(--blue-deep);word-break:break-all;background:var(--bg2);border:1px solid var(--line-blue);border-radius:9px;padding:7px 9px;display:flex;gap:7px;align-items:flex-start;line-height:1.35;font-weight:600}
+.res-url .ic{width:13px;height:13px;color:var(--blue);flex:none;margin-top:1px}
+.res-actions{display:flex;gap:11px;align-items:center}
+.qr-thumb{width:80px;height:80px;flex:none;border:1.5px solid var(--line-blue);border-radius:11px;background:#fff;padding:4px;transition:all .16s;position:relative}
+.qr-thumb:hover{border-color:var(--amber);box-shadow:0 0 0 3px rgba(255,215,0,.3);transform:translateY(-2px)}
+.qr-thumb svg{width:100%;height:100%}
+.qr-thumb::after{content:"QR";position:absolute;bottom:-8px;left:50%;transform:translateX(-50%);font-size:8.5px;font-weight:800;letter-spacing:.06em;background:var(--blue-deep);color:#fff;padding:1px 7px;border-radius:6px}
+.res-btns{display:flex;flex-direction:column;gap:7px;flex:1;min-width:0}
+.res-btns .btn{width:100%}
+.res-status{font-size:10.5px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--green-tint);color:var(--green-deep);align-self:flex-start}
+.res-internal{display:flex;gap:11px;align-items:center;background:var(--bg2);border:1px dashed var(--line-blue);border-radius:11px;padding:10px 12px}
+.res-internal .ic{width:26px;height:26px;color:var(--blue);flex:none}
+.res-internal span{font-size:11.5px;color:var(--muted);font-weight:600;line-height:1.35}
 .fb-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:18px;align-items:start}
 .fb-card{padding:24px}
 .fb-head{display:flex;align-items:center;gap:12px;margin-bottom:6px}
 .fb-head .fb-ic{width:46px;height:46px;flex:none;border-radius:13px;display:grid;place-items:center;background:var(--blue-tint);color:var(--blue-deep)}
 .fb-head h3{font-size:17px;line-height:1.3}
 .fb-head p{font-size:12px;color:var(--muted);font-weight:600}
-.fb-sub{font-size:13px;color:var(--muted);margin-bottom:16px}
-.qa-form{display:grid;gap:11px;background:var(--bg2);border:1px solid var(--line-blue);border-radius:14px;padding:16px;margin-bottom:16px;transition:box-shadow .3s}
-.qa-form.flash{box-shadow:0 0 0 4px rgba(255,215,0,.5)}
+.fb-sub{font-size:13px;color:var(--muted);margin-bottom:14px}
+.group-note{display:flex;gap:9px;align-items:flex-start;background:linear-gradient(135deg,#FFF8E1,#FFF3D6);border:1px solid #FDE68A;border-radius:11px;padding:10px 13px;font-size:12.2px;color:#6B4E00;margin-bottom:14px;line-height:1.45}
+.group-note .ic{width:15px;height:15px;color:var(--amber-deep);flex:none;margin-top:2px}
+.group-note b{color:#7A4D00}
+.qa-form{display:grid;gap:11px;background:var(--bg2);border:1px solid var(--line-blue);border-radius:14px;padding:16px;margin-bottom:14px}
 .qa-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.qa-row.name{grid-template-columns:1.25fr .75fr}
 .field label{display:block;font-size:11.5px;font-weight:800;color:var(--ink2);margin-bottom:5px;letter-spacing:.03em}
 .field input,.field select,.field textarea{width:100%;padding:10px 13px;border-radius:10px;border:1.5px solid var(--line-blue);background:#fff;font-size:13.5px;transition:border-color .15s,box-shadow .15s;color:var(--ink)}
 .field textarea{min-height:84px;resize:vertical}
 .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--sky);box-shadow:0 0 0 3px rgba(59,130,246,.18)}
+.field input.bad,.field textarea.bad{border-color:#FCA5A5;box-shadow:0 0 0 3px rgba(220,38,38,.12)}
+.field .hintlet{font-size:10.5px;color:var(--muted);font-weight:600;margin-top:4px;display:block}
 .qa-err{display:none;font-size:12px;color:var(--red-deep);font-weight:700;align-items:center;gap:6px}
 .qa-err.show{display:flex}
 .qa-err .ic{width:14px;height:14px}
-.qa-list-head{display:flex;align-items:center;gap:9px;margin-bottom:10px}
+.sug-row{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.sug-row .sug-lbl{font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.sug{padding:6px 12px;border-radius:999px;background:#fff;border:1.5px dashed var(--line-blue);font-size:12px;font-weight:700;color:var(--blue-deep);transition:all .15s}
+.sug:hover{border-style:solid;border-color:var(--sky);background:var(--blue-tint);transform:translateY(-1px)}
+.qa-list-head{display:flex;align-items:center;gap:9px;margin-bottom:10px;flex-wrap:wrap}
 .qa-list-head h4{font-size:13.5px}
 .qa-count{font-size:11px;font-weight:800;background:var(--blue-tint);color:var(--blue-deep);padding:3px 9px;border-radius:999px}
-.qa-list{display:grid;gap:10px;max-height:340px;padding-right:6px}
+.qa-clear{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:var(--red-deep);padding:6px 11px;border-radius:9px;border:1.5px solid var(--red-tint);background:#fff;transition:all .15s}
+.qa-clear:hover:not([disabled]){background:var(--red-tint)}
+.qa-clear[disabled]{opacity:.45;pointer-events:none}
+.qa-clear .ic{width:14px;height:14px}
+.qa-filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:11px}
+.qa-filters .f-chip{padding:6px 12px;font-size:12.5px;min-height:34px}
+.qa-list{display:grid;gap:10px;max-height:360px;padding-right:6px}
 .qa-item{border:1px solid var(--line-blue);border-radius:12px;padding:13px 15px;background:#fff;animation:fadeUp .3s ease}
 .qa-item-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
 .qa-item-top b{font-size:13px}
+.qa-grp{font-size:11px;font-weight:800;padding:2px 9px;border-radius:999px;background:var(--blue-tint);color:var(--blue-deep);border:1px solid #BBD6FF;letter-spacing:.02em}
 .qa-role{font-size:10.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--surface2);color:var(--muted)}
 .qa-cat{font-size:10.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--gold-tint);color:#8A5A00}
 .qa-date{font-size:11px;color:var(--muted);margin-left:auto}
@@ -458,9 +480,13 @@ section.block.warm{background:linear-gradient(180deg,#FFFDF4,#F8FAFC)}
 .qa-a b .ic{width:13px;height:13px}
 .qa-pending{margin-top:9px;display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:800;color:var(--amber-deep);background:var(--gold-tint);padding:5px 11px;border-radius:999px}
 .qa-pending .ic{width:13px;height:13px}
+.qa-empty{border:1.5px dashed var(--line-blue);border-radius:14px;padding:26px 20px;text-align:center;background:linear-gradient(160deg,#F8FAFF,#EFF6FF)}
+.qa-empty .qe-ic{width:54px;height:54px;border-radius:16px;background:#fff;border:1px solid var(--line-blue);display:grid;place-items:center;margin:0 auto 12px;color:var(--blue);box-shadow:var(--sh-sm)}
+.qa-empty .qe-ic .ic{width:26px;height:26px}
+.qa-empty b{display:block;font-size:14.5px;color:var(--blue-ink);margin-bottom:5px}
+.qa-empty p{font-size:12.8px;color:var(--muted);max-width:340px;margin:0 auto}
 .local-note{margin-top:12px;font-size:11.5px;color:var(--muted);display:flex;gap:7px;align-items:flex-start}
 .local-note .ic{width:14px;height:14px;color:var(--info);flex:none;margin-top:1px}
-/* опитування */
 .poll-opts{display:grid;gap:9px;margin-bottom:16px}
 .poll-opt{display:flex;align-items:center;gap:11px;padding:11px 14px;border-radius:12px;border:1.5px solid var(--line-blue);background:#fff;font-weight:700;font-size:13.5px;color:var(--ink2);transition:all .15s;text-align:left;width:100%}
 .poll-opt:hover{border-color:var(--sky);background:var(--bg2);transform:translateX(3px)}
@@ -471,6 +497,8 @@ section.block.warm{background:linear-gradient(180deg,#FFFDF4,#F8FAFC)}
 .poll-opt.mine .p-my{display:inline-flex}
 .poll-opt .p-my .ic{width:13px;height:13px;fill:var(--amber);color:var(--amber)}
 .poll-chart{display:grid;gap:11px;padding:16px;background:var(--bg2);border-radius:14px;border:1px solid var(--line-blue)}
+.poll-empty{display:flex;gap:8px;align-items:flex-start;font-size:12.3px;font-weight:700;color:var(--blue-deep);background:#fff;border:1px dashed var(--line-blue);border-radius:10px;padding:10px 12px}
+.poll-empty .ic{width:15px;height:15px;color:var(--info);flex:none;margin-top:1px}
 .poll-row .pr-top{display:flex;align-items:baseline;gap:8px;font-size:12.5px;font-weight:700;color:var(--ink2);margin-bottom:5px}
 .poll-row .pr-top b{margin-left:auto;font-size:12.5px;color:var(--blue-deep)}
 .poll-row .pr-top span{color:var(--muted);font-weight:600;font-size:11.5px}
@@ -478,9 +506,13 @@ section.block.warm{background:linear-gradient(180deg,#FFFDF4,#F8FAFC)}
 .pr-bar i{display:block;height:100%;width:0;border-radius:7px;transition:width .7s cubic-bezier(.22,1,.36,1)}
 .poll-total{display:flex;align-items:center;gap:10px;margin-top:13px;font-size:12.5px;color:var(--muted);font-weight:700;flex-wrap:wrap}
 .poll-total b{color:var(--blue-deep)}
-.poll-reset{margin-left:auto;font-size:12px;font-weight:700;color:var(--red-deep);display:inline-flex;gap:5px;align-items:center;padding:6px 10px;border-radius:8px}
-.poll-reset:hover{background:var(--red-tint)}
-.poll-reset .ic{width:13px;height:13px}
+.poll-acts{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.poll-reset,.poll-zero{font-size:12px;font-weight:700;display:inline-flex;gap:5px;align-items:center;padding:6px 10px;border-radius:8px;transition:background .15s}
+.poll-reset{color:var(--blue-deep)}
+.poll-reset:hover{background:var(--blue-tint)}
+.poll-zero{color:var(--red-deep)}
+.poll-zero:hover{background:var(--red-tint)}
+.poll-reset .ic,.poll-zero .ic{width:13px;height:13px}
 /* ============ МОДАЛЬ ============ */
 dialog.dlg{position:fixed;inset:0;width:100vw;height:100dvh;max-width:100vw;max-height:100dvh;margin:0;padding:22px;border:0;background:transparent;display:none;place-items:center;overflow:hidden;z-index:1000}
 dialog.dlg[open]{display:grid}
@@ -488,14 +520,13 @@ dialog.dlg::backdrop{background:rgba(15,23,42,.55);backdrop-filter:blur(5px)}
 dialog.dlg.fallback{background:rgba(15,23,42,.55)}
 .dlg-card{background:#fff;border-radius:22px;box-shadow:var(--sh-lg);width:100%;max-width:600px;max-height:calc(100dvh - 44px);display:flex;flex-direction:column;overflow:hidden;animation:dlgIn .28s cubic-bezier(.22,1,.36,1)}
 @keyframes dlgIn{from{opacity:0;transform:translateY(22px) scale(.97)}to{opacity:1;transform:none}}
-.dlg-card.wide{max-width:700px}
+.dlg-card.wide{max-width:760px}
 .dlg-head{display:flex;align-items:center;gap:12px;padding:18px 22px;border-bottom:1px solid var(--line-blue);flex:none}
 .dlg-head h3{font-size:17px;flex:1;min-width:0}
 .dlg-x{width:38px;height:38px;flex:none;border-radius:11px;display:grid;place-items:center;color:var(--muted);background:var(--surface2);transition:all .15s}
 .dlg-x:hover{background:var(--red-tint);color:var(--red)}
 .dlg-body{padding:22px;overflow-y:auto;overscroll-behavior:contain}
 .dlg-body::-webkit-scrollbar{width:9px}
-/* екстрена пам'ятка */
 .sos-hero{background:linear-gradient(135deg,#DC2626,#EA580C);color:#fff;padding:20px 22px;display:flex;gap:14px;align-items:center}
 .sos-hero .ic{width:34px;height:34px;flex:none}
 .sos-hero h3{color:#fff;font-size:19px}
@@ -513,7 +544,6 @@ dialog.dlg.fallback{background:rgba(15,23,42,.55)}
 .sos-script ol{margin-left:18px;display:grid;gap:3px}
 .sos-extra{font-size:12.3px;color:var(--muted);display:flex;gap:8px;margin-bottom:16px}
 .sos-extra .ic{width:15px;height:15px;color:var(--info);flex:none;margin-top:2px}
-/* довідник у модалі */
 .ref-dlg-top{display:flex;gap:16px;align-items:center;margin-bottom:16px}
 .ref-dlg-ic{width:104px;height:104px;flex:none;border-radius:20px;padding:9px;display:grid;place-items:center}
 .ref-dlg-top h4{font-size:18px;line-height:1.3;margin-top:6px}
@@ -529,9 +559,8 @@ dialog.dlg.fallback{background:rgba(15,23,42,.55)}
 .ref-row.bans li::before{content:"✕";font-weight:800;color:var(--red);flex:none}
 .ref-nav{display:flex;align-items:center;gap:10px;margin-top:18px;padding-top:15px;border-top:1px dashed var(--line-blue)}
 .ref-nav span{font-size:12.5px;font-weight:800;color:var(--muted);margin:0 auto}
-/* ресурс у модалі */
-.res-dlg-cover{height:120px;display:grid;place-items:center;position:relative}
-.res-dlg-cover .ic{width:52px;height:52px;color:#fff;filter:drop-shadow(0 4px 10px rgba(0,0,0,.3))}
+.res-dlg-cover{height:112px;display:grid;place-items:center;position:relative}
+.res-dlg-cover .ic{width:48px;height:48px;color:#fff;filter:drop-shadow(0 4px 10px rgba(0,0,0,.3))}
 .res-dlg-chips{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}
 .res-dlg-chips .chip{background:var(--bg2);border:1px solid var(--line-blue);color:var(--ink2)}
 .res-dlg-desc{font-size:14px;color:var(--ink2);margin-bottom:14px}
@@ -540,10 +569,22 @@ dialog.dlg.fallback{background:rgba(15,23,42,.55)}
 .res-inside ul{list-style:none;display:grid;gap:7px}
 .res-inside li{display:flex;gap:9px;font-size:13px;color:var(--ink2)}
 .res-inside li .ic{width:16px;height:16px;color:var(--green);flex:none;margin-top:2px}
-.res-dlg-actions{display:flex;gap:10px;flex-wrap:wrap}
-.res-dlg-note{margin-top:12px;font-size:11.5px;color:var(--muted);display:flex;gap:7px}
-.res-dlg-note .ic{width:14px;height:14px;flex:none;color:var(--info);margin-top:1px}
-/* ============ ПІДВАЛ ============ */
+.qr-flex{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}
+.qr-big{width:236px;height:236px;flex:none;background:#fff;border:1.5px solid var(--line-blue);border-radius:16px;padding:9px;box-shadow:var(--sh-sm)}
+.qr-big svg{width:100%;height:100%}
+.qr-side{flex:1;min-width:230px;display:flex;flex-direction:column;gap:10px}
+.qr-cap{font-size:12px;color:var(--muted);font-weight:700;text-align:center;margin-top:8px}
+.url-box{display:flex;gap:9px;align-items:flex-start;background:var(--bg2);border:1px solid var(--line-blue);border-radius:11px;padding:10px 12px;font-size:11.8px;word-break:break-all;color:var(--blue-deep);font-weight:600;line-height:1.4}
+.url-box .ic{width:14px;height:14px;color:var(--blue);flex:none;margin-top:2px}
+.qr-all-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(196px,1fr));gap:14px}
+.qr-all-item{border:1px solid var(--line-blue);border-radius:14px;padding:13px;text-align:center;background:#fff;display:flex;flex-direction:column;gap:8px}
+.qr-all-item .qa-qr{width:132px;height:132px;margin:0 auto}
+.qr-all-item .qa-qr svg{width:100%;height:100%}
+.qr-all-item b{font-size:12.3px;line-height:1.3;color:var(--blue-ink)}
+.qr-all-item .n{font-size:10px;font-weight:800;color:var(--amber-deep);letter-spacing:.08em}
+.qr-all-item span{font-size:10px;color:var(--muted);word-break:break-all;line-height:1.35}
+.qr-all-item .btn{width:100%}
+/* ============ ПІДВАЛ / ТОСТИ ============ */
 footer{background:linear-gradient(170deg,#10275C,#1E3A8A 55%,#0F2B66);color:#DBEAFE;position:relative;overflow:hidden}
 footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E")}
 .foot-grid{position:relative;display:grid;grid-template-columns:1.2fr 1fr .8fr;gap:36px;padding:52px 0 36px}
@@ -564,7 +605,6 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
 .foot-bottom{position:relative;border-top:1px solid rgba(255,255,255,.14);padding:18px 0 24px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:12px;color:#9FB8E8}
 .foot-bottom .flag-mini{width:26px;height:18px;border-radius:4px;overflow:hidden;flex:none;box-shadow:0 2px 6px rgba(0,0,0,.3)}
 .foot-bottom .fb-right{margin-left:auto;display:flex;gap:8px;align-items:center}
-/* ============ ТОСТИ ============ */
 .toasts{position:fixed;right:18px;bottom:18px;z-index:1200;display:flex;flex-direction:column;gap:10px;max-width:min(380px,calc(100vw - 36px))}
 .toast{background:#fff;border:1px solid var(--line-blue);border-left:5px solid var(--blue);border-radius:14px;box-shadow:var(--sh-lg);padding:13px 15px;display:flex;gap:11px;align-items:flex-start;animation:toastIn .3s cubic-bezier(.22,1,.36,1);position:relative;overflow:hidden}
 @keyframes toastIn{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
@@ -600,18 +640,24 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
   .p-num{flex:1;border:1.2pt solid #0057B7;border-radius:6pt;padding:6pt 8pt;break-inside:avoid}
   .p-num b{font-size:16pt;color:#B91C1C;display:block}
   .p-num span{font-size:8.4pt;display:block}
-  .p-cols{display:flex;gap:12pt}
-  .p-cols>div{flex:1}
-  .print-sheet ol{margin-left:15pt;display:grid;gap:3pt}
+  .print-sheet ol{list-style:none;margin-left:2pt;display:grid;gap:3pt}
   .print-sheet ol li{break-inside:avoid}
   .print-sheet ol li::before{content:"☐ ";color:#0057B7;font-weight:700}
-  .print-sheet ol{list-style:none;margin-left:2pt}
   .p-rules{display:grid;gap:5pt}
   .p-rule{border:1pt solid #99A;border-left:3pt solid #F59E0B;border-radius:4pt;padding:5pt 8pt;break-inside:avoid}
   .p-rule b{color:#1E3A8A}
   .p-table{width:100%;border-collapse:collapse;margin:5pt 0;font-size:9pt}
   .p-table th,.p-table td{border:.8pt solid #889;padding:3.5pt 6pt;text-align:left}
   .p-table th{background:#EFF6FF;color:#1E3A8A}
+  .p-res{width:100%;border-collapse:collapse;margin:6pt 0;font-size:9pt}
+  .p-res th,.p-res td{border:.8pt solid #889;padding:4pt 6pt;vertical-align:top}
+  .p-res th{background:#EFF6FF;color:#1E3A8A;font-size:9pt}
+  .p-res tr{break-inside:avoid}
+  .p-res td b{color:#1E3A8A}
+  .p-res .p-n{width:8mm;text-align:center;font-weight:700}
+  .p-res .p-qr{width:30mm;text-align:center}
+  .p-res .p-qr svg{width:27mm;height:27mm}
+  .p-res .p-url{font-size:7.8pt;word-break:break-all;color:#0057B7;display:block;margin-top:3pt}
   .p-ref{border-bottom:.6pt dashed #99A;padding:3.5pt 0;break-inside:avoid}
   .p-ref b{color:#B91C1C}
   .p-foot{margin-top:14pt;border-top:1.5pt solid #0057B7;padding-top:6pt;font-size:8.6pt;color:#333;display:flex;justify-content:space-between;gap:10pt}
@@ -625,6 +671,7 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
   .model-grid{grid-template-columns:1fr}
   .triad-card{position:static;max-width:460px;margin:0 auto}
   .sec-num{font-size:90px;top:-24px}
+  .res-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:920px){
   .nav-links{display:none}
@@ -634,6 +681,7 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
   .foot-grid{grid-template-columns:1fr;gap:30px}
   .brief-cols.two{grid-template-columns:1fr}
 }
+@media (max-width:680px){.res-grid{grid-template-columns:1fr}}
 @media (max-width:640px){
   :root{--nav-h:60px}
   body{font-size:15px}
@@ -647,7 +695,7 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
   .hero{padding-top:calc(var(--nav-h) + 34px)}
   section.block{padding:52px 0}
   .hero-side{flex-direction:column}
-  .qa-row{grid-template-columns:1fr}
+  .qa-row,.qa-row.name{grid-template-columns:1fr}
   .sos-grid{grid-template-columns:1fr}
   .sec-num{display:none}
   .role-tab{flex:1;min-width:140px}
@@ -656,7 +704,10 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
   .dlg-card{max-height:calc(100dvh - 24px)}
   dialog.dlg{padding:12px}
   .ref-dlg-top{flex-direction:column;text-align:center}
+  .qr-big{width:200px;height:200px;margin:0 auto}
   .toasts{right:12px;bottom:12px}
+  .qa-clear{margin-left:0}
+  .poll-acts{margin-left:0;width:100%}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -668,7 +719,6 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
 <body>
 <a class="skip" href="#model">Перейти до основного вмісту</a>
 
-<!-- ===== SVG-СПРАЙТ ===== -->
 <svg style="display:none" aria-hidden="true">
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-3.6 8-10V5.2L12 2 4 5.2V12c0 6.4 8 10 8 10z"/></symbol>
   <symbol id="i-shieldCheck" viewBox="0 0 24 24"><path d="M12 22s8-3.6 8-10V5.2L12 2 4 5.2V12c0 6.4 8 10 8 10z"/><path d="M8.8 11.6l2.2 2.2 4.4-4.8"/></symbol>
@@ -679,10 +729,9 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
   <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4.5 13.5H11L9.5 22 19 10.5h-6.5L13 2z"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
   <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></symbol>
-  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.8L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.8a2 2 0 0 0-3.4 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.8L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.8a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
-  <symbol id="i-chevD" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
   <symbol id="i-chevR" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
   <symbol id="i-chevL" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
   <symbol id="i-arrowR" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
@@ -691,22 +740,22 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
   <symbol id="i-filter" viewBox="0 0 24 24"><path d="M22 3H2l8 9.5V19l4 2v-8.5L22 3z"/></symbol>
   <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
   <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></symbol>
-  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M10 11v6M14 11v6"/></symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></symbol>
-  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4"/><path d="M7 4h10v6a5 5 0 0 1-10 0V4z"/><path d="M7 5H3.5v1.5A3.5 3.5 0 0 0 7 10"/><path d="M17 5h3.5v1.5A3.5 3.5 0 0 1 17 10"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4"/><path d="M7 4h10v6a5 5 0 0 1-10 0V4z"/><path d="M7 5H3.5v1.5A3.5 3.5 0 0 0 7 10M17 5h3.5v1.5A3.5 3.5 0 0 1 17 10"/></symbol>
   <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol>
   <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></symbol>
   <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></symbol>
   <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
-  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 21h16"/><path d="M7 21v-7M12 21V6M17 21v-10"/></symbol>
   <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
-  <symbol id="i-building" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1"/><path d="M10 21v-3h4v3"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16.5 3.1a4 4 0 0 1 0 7.8"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path d="M3 21h18M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1M10 21v-3h4v3"/></symbol>
   <symbol id="i-medcross" viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3z"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
   <symbol id="i-wind" viewBox="0 0 24 24"><path d="M9.59 4.59A2 2 0 1 1 11 8H2"/><path d="M12.59 19.41A2 2 0 1 0 14 16H2"/><path d="M17.73 7.73A2.5 2.5 0 1 1 19.5 12H2"/></symbol>
   <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.7s6.5 7 6.5 11.3a6.5 6.5 0 0 1-13 0C5.5 9.7 12 2.7 12 2.7z"/></symbol>
-  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
   <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></symbol>
   <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
   <symbol id="i-rad" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M10.4 9.2L7.2 3.7A9.6 9.6 0 0 1 16.8 3.7L13.6 9.2A3.2 3.2 0 0 0 10.4 9.2Z"/><path fill="currentColor" stroke="none" transform="rotate(120 12 12)" d="M10.4 9.2L7.2 3.7A9.6 9.6 0 0 1 16.8 3.7L13.6 9.2A3.2 3.2 0 0 0 10.4 9.2Z"/><path fill="currentColor" stroke="none" transform="rotate(240 12 12)" d="M10.4 9.2L7.2 3.7A9.6 9.6 0 0 1 16.8 3.7L13.6 9.2A3.2 3.2 0 0 0 10.4 9.2Z"/><circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"/></symbol>
@@ -717,14 +766,17 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
   <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></symbol>
   <symbol id="i-bookOpen" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></symbol>
   <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></symbol>
-  <symbol id="i-section" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14L21 3"/></symbol>
+  <symbol id="i-qr" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM19 14h2M14 19h3M19 19h2M19 21h2"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5M12 15V3"/></symbol>
 </svg>
 
-<!-- ===== ДРУКОВА ПАМ'ЯТКА (будується скриптом) ===== -->
 <div class="print-sheet" id="printSheet" aria-hidden="true"></div>
+<datalist id="groupList"></datalist>
 
 <div class="screen">
-<!-- ===== ШАПКА ===== -->
 <header class="topbar" id="topbar">
   <div class="topbar-in">
     <a class="brand" href="#top" aria-label="На початок сторінки">
@@ -753,11 +805,10 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
   <a href="#briefings" data-spy="briefings"><svg class="ic"><use href="#i-listChecks"/></svg>Інструктажі та алгоритми</a>
   <a href="#simulator" data-spy="simulator"><svg class="ic"><use href="#i-spark"/></svg>Тренажер-симулятор</a>
   <a href="#reference" data-spy="reference"><svg class="ic"><use href="#i-alert"/></svg>Знаки та ВНП</a>
-  <a href="#ecosystem" data-spy="ecosystem"><svg class="ic"><use href="#i-bookOpen"/></svg>Ресурси та відгуки</a>
+  <a href="#ecosystem" data-spy="ecosystem"><svg class="ic"><use href="#i-qr"/></svg>Ресурси, QR-коди та відгуки</a>
 </nav>
 
 <main id="top">
-<!-- ===== HERO ===== -->
 <section class="hero" id="hero">
   <span class="glow g1"></span><span class="glow g2"></span><span class="glow g3"></span>
   <div class="wrap hero-grid">
@@ -769,19 +820,20 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
       <div class="hero-meta">
         <span class="chip"><svg class="ic"><use href="#i-medcross"/></svg>Медсестринство</span>
         <span class="chip"><svg class="ic"><use href="#i-drop"/></svg>Фармація</span>
-        <span class="chip"><svg class="ic"><use href="#i-pin"/></svg>м. Шостка, Сумщина</span>
+        <span class="chip"><svg class="ic"><use href="#i-users"/></svg>Групи: 1М · 1Л · 2Ла · 2М · 2Лб · 2Фа · 2Фб</span>
         <span class="chip"><svg class="ic"><use href="#i-calendar"/></svg>2026–2027 н. р.</span>
       </div>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#simulator"><svg class="ic"><use href="#i-spark"/></svg>Почати тренажер</a>
         <button class="btn btn-gold" type="button" data-sos><svg class="ic"><use href="#i-phone"/></svg>Екстрена пам’ятка</button>
-        <a class="btn btn-ghost" href="#model"><svg class="ic"><use href="#i-shield"/></svg>Про модель</a>
+        <a class="btn btn-ghost" href="#ecosystem"><svg class="ic"><use href="#i-qr"/></svg>Вебресурси та QR</a>
       </div>
       <blockquote class="hero-quote">«Безпека — не предмет у розкладі, а культура щоденних дій. Майбутній медик має вміти діяти раніше, ніж злякатися.»<small>— авторська теза проєкту</small></blockquote>
       <div class="hero-steps" aria-label="Як користуватися сторінкою">
         <a href="#model"><i>1</i>Оберіть роль у моделі</a>
         <a href="#briefings"><i>2</i>Опрацюйте алгоритми</a>
         <a href="#simulator"><i>3</i>Пройдіть 6 кейсів</a>
+        <a href="#ecosystem"><i>4</i>Скануйте QR ресурсів</a>
       </div>
     </div>
     <aside class="hero-side">
@@ -800,8 +852,8 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
       <div class="stat-grid">
         <div class="stat-tile"><b>3<em>→</em>1</b><span>ролі об’єднані в одну керовану систему</span></div>
         <div class="stat-tile"><b>6</b><span>ситуаційних кейсів-симуляцій із розбором</span></div>
-        <div class="stat-tile"><b>9</b><span>інтерактивних пам’яток довідника ВНП і знаків</span></div>
-        <div class="stat-tile"><b>2</b><span>покрокові алгоритми-чек-листи дій</span></div>
+        <div class="stat-tile"><b>5</b><span>опублікованих вебресурсів із QR-кодами</span></div>
+        <div class="stat-tile"><b>9</b><span>пам’яток довідника ВНП і знаків небезпеки</span></div>
       </div>
     </aside>
   </div>
@@ -821,7 +873,7 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
       <div class="card triad-card" data-reveal>
         <h3><svg class="ic"><use href="#i-spark"/></svg>Схема синергії ролей</h3>
         <p class="triad-hint">Натисніть на контур схеми або на вкладку праворуч — панель оновиться.</p>
-        <svg class="triad-svg" viewBox="0 0 360 330" role="img" aria-label="Три контури безпеки, що перетинаються: цивільний захист, охорона праці, освітній процес">
+        <svg class="triad-svg" viewBox="0 0 360 330" role="img" aria-label="Три контури безпеки, що перетинаються">
           <g style="mix-blend-mode:multiply">
             <circle class="lobe" data-role="cz" cx="128" cy="122" r="96" fill="#0057B7" opacity=".62"/>
             <circle class="lobe" data-role="op" cx="232" cy="122" r="96" fill="#EA580C" opacity=".62"/>
@@ -879,7 +931,6 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
       <span class="filter-count num" id="briefCount"></span>
     </div>
     <div class="brief-grid" id="briefGrid"></div>
-
     <div class="chk-zone">
       <div class="chk-zone-head" data-reveal>
         <h3><svg class="ic ic-lg"><use href="#i-listChecks"/></svg>Покрокові інтерактивні чек-листи</h3>
@@ -941,9 +992,16 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
   <div class="wrap">
     <div class="sec-head" data-reveal>
       <span class="sec-num" aria-hidden="true">05</span>
-      <span class="kicker"><svg class="ic"><use href="#i-bookOpen"/></svg>Блок 5 · Портфоліо ресурсів та зворотний зв’язок</span>
+      <span class="kicker"><svg class="ic"><use href="#i-qr"/></svg>Блок 5 · Портфоліо вебресурсів та зворотний зв’язок</span>
       <h2 class="sec-title">Цифрова екосистема викладача<span class="dot">.</span></h2>
-      <p class="sec-lead">Авторські цифрові розробки, що вже працюють в освітньому процесі коледжу, та живі інструменти зворотного зв’язку: питання інженеру з ОП і швидке опитування з діаграмою результатів.</p>
+      <p class="sec-lead">Систематизований перелік спеціалізованих інтерактивних вебресурсів з охорони праці, безпеки життєдіяльності та цивільного захисту, розроблених для КЗ СОР «Шосткинський фаховий медичний коледж»: прямі посилання та QR-коди для миттєвого переходу зі смартфона.</p>
+    </div>
+    <div class="res-toolbar" data-reveal>
+      <span class="chip"><svg class="ic"><use href="#i-link"/></svg>5 опублікованих вебресурсів</span>
+      <span class="chip"><svg class="ic"><use href="#i-qr"/></svg>QR-коди згенеровано офлайн, без сторонніх сервісів</span>
+      <span class="spacer"></span>
+      <button class="btn btn-ghost btn-sm" type="button" id="qrAllBtn"><svg class="ic"><use href="#i-qr"/></svg>QR-коди всіх ресурсів</button>
+      <button class="btn btn-gold btn-sm" type="button" data-print><svg class="ic"><use href="#i-print"/></svg>Друкувати перелік з QR</button>
     </div>
     <div class="res-grid" id="resGrid" data-reveal></div>
     <div class="fb-grid">
@@ -953,19 +1011,33 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
           <div><h3>Питання інженеру з ОП / відповідальному за ЦЗ</h3><p>для здобувачів освіти, колег і батьків</p></div>
         </div>
         <p class="fb-sub">Запитайте про інструктажі, укриття, електробезпеку лабораторій чи дії під час тривоги — відповіді готує автор проєкту.</p>
+        <p class="group-note"><svg class="ic"><use href="#i-users"/></svg><span><b>Групи здобувачів освіти:</b> 1М, 1Л, 2Ла, 2М, 2Лб, 2Фа, 2Фб тощо. Формат — курс і напрям групи, за потреби підгрупа «а» / «б». Можна обрати зі списку або ввести свою.</span></p>
         <form class="qa-form" id="qaForm" novalidate>
-          <div class="qa-row">
-            <div class="field"><label for="qaName">Ім’я (необов’язково)</label><input id="qaName" type="text" maxlength="40" placeholder="Напр., Олена, група М-21" autocomplete="name"></div>
-            <div class="field"><label for="qaRole">Хто запитує</label><select id="qaRole"><option>Здобувач освіти</option><option>Викладач / колега</option><option>Батьки</option><option>Гість сторінки</option></select></div>
+          <div class="qa-row name">
+            <div class="field"><label for="qaName">Ім’я (необов’язково)</label><input id="qaName" type="text" maxlength="40" placeholder="Напр., Олена" autocomplete="name"></div>
+            <div class="field"><label for="qaGroup">Група</label><input id="qaGroup" type="text" list="groupList" maxlength="10" placeholder="2М" autocomplete="off"><span class="hintlet">1М · 2Ла · 2Фб…</span></div>
           </div>
-          <div class="field"><label for="qaCat">Тема питання</label><select id="qaCat"><option>Цивільний захист та укриття</option><option>Охорона праці та інструктажі</option><option>Пожежна й електробезпека</option><option>Мінна та радіаційно-хімічна безпека</option><option>Домедична допомога</option><option>Цифрові ресурси автора</option></select></div>
+          <div class="qa-row">
+            <div class="field"><label for="qaRole">Хто запитує</label><select id="qaRole"><option>Здобувач освіти</option><option>Викладач / колега</option><option>Батьки</option><option>Гість сторінки</option></select></div>
+            <div class="field"><label for="qaCat">Тема питання</label><select id="qaCat"><option>Цивільний захист та укриття</option><option>Охорона праці та інструктажі</option><option>Пожежна й електробезпека</option><option>Мінна та радіаційно-хімічна безпека</option><option>Домедична допомога</option><option>Цифрові ресурси автора</option></select></div>
+          </div>
           <div class="field"><label for="qaText">Ваше питання *</label><textarea id="qaText" maxlength="500" placeholder="Сформулюйте питання (щонайменше 10 символів)…"></textarea></div>
-          <p class="qa-err" id="qaErr"><svg class="ic"><use href="#i-alert"/></svg><span>Питання має містити щонайменше 10 символів.</span></p>
+          <p class="qa-err" id="qaErr"><svg class="ic"><use href="#i-alert"/></svg><span id="qaErrText">Питання має містити щонайменше 10 символів.</span></p>
           <button class="btn btn-primary" type="submit"><svg class="ic"><use href="#i-send"/></svg>Надіслати питання</button>
         </form>
-        <div class="qa-list-head"><h4>Стрічка питань</h4><span class="qa-count num" id="qaCount"></span></div>
+        <div class="sug-row" id="sugRow">
+          <span class="sug-lbl">Шаблони (заповнюють форму):</span>
+          <button class="sug" type="button" data-sug="0">Дії під час тривоги в дорозі</button>
+          <button class="sug" type="button" data-sug="1">Вогнегасник для медкабінету</button>
+          <button class="sug" type="button" data-sug="2">Знахідка біля корпусу</button>
+        </div>
+        <div class="qa-list-head">
+          <h4>Стрічка питань</h4><span class="qa-count num" id="qaCount">0</span>
+          <button class="qa-clear" type="button" id="qaClear" disabled><svg class="ic"><use href="#i-trash"/></svg>Очистити стрічку</button>
+        </div>
+        <div class="qa-filters" id="qaFilters" role="group" aria-label="Фільтр за групою"></div>
         <div class="qa-list scroll-y" id="qaList"></div>
-        <p class="local-note"><svg class="ic"><use href="#i-info"/></svg>Демо-режим без сервера: нові питання зберігаються у вашому браузері (localStorage) і видимі лише вам. Для реальної відповіді передайте питання автору під час консультації.</p>
+        <p class="local-note"><svg class="ic"><use href="#i-info"/></svg>Демо-режим без сервера: питання та назви груп зберігаються лише у вашому браузері (localStorage). Стрічка стартує порожньою — жодних заздалегідь доданих записів.</p>
       </div>
       <div class="card fb-card" data-reveal style="--d:90ms">
         <div class="fb-head">
@@ -975,8 +1047,14 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
         <p class="fb-sub"><strong>Який безпековий тренажер найбільш актуальний для вас?</strong> Оберіть варіант — діаграма оновиться миттєво. Голос можна змінити.</p>
         <div class="poll-opts" id="pollOpts" role="group" aria-label="Варіанти голосування"></div>
         <div class="poll-chart" id="pollChart" aria-label="Результати опитування"></div>
-        <div class="poll-total"><span>Всього голосів: <b class="num" id="pollTotal" aria-live="polite">0</b></span><button class="poll-reset" type="button" id="pollReset" hidden><svg class="ic"><use href="#i-undo"/></svg>Скасувати мій голос</button></div>
-        <p class="local-note"><svg class="ic"><use href="#i-info"/></svg>Результати зберігаються локально (демо без сервера). Стартові значення — підсумки опитування груп коледжу восени 2026 року.</p>
+        <div class="poll-total">
+          <span>Всього голосів: <b class="num" id="pollTotal" aria-live="polite">0</b></span>
+          <span class="poll-acts">
+            <button class="poll-reset" type="button" id="pollReset" hidden><svg class="ic"><use href="#i-undo"/></svg>Скасувати мій голос</button>
+            <button class="poll-zero" type="button" id="pollZero" hidden><svg class="ic"><use href="#i-refresh"/></svg>Обнулити опитування</button>
+          </span>
+        </div>
+        <p class="local-note"><svg class="ic"><use href="#i-info"/></svg>Результати зберігаються локально (демо без сервера). Лічильники стартують з нуля — попередніх голосів немає.</p>
       </div>
     </div>
   </div>
@@ -984,7 +1062,6 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
 </main>
 
 <div class="ornament" aria-hidden="true" style="background-color:#EFF6FF"></div>
-<!-- ===== ПІДВАЛ ===== -->
 <footer>
   <div class="wrap">
     <div class="foot-grid">
@@ -1012,9 +1089,10 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
         <h4><svg class="ic"><use href="#i-print"/></svg>Матеріали</h4>
         <div class="foot-actions">
           <button class="btn btn-gold" type="button" data-print><svg class="ic"><use href="#i-print"/></svg>Версія для друку / Зберегти пам’ятку</button>
+          <button class="btn btn-ghost" type="button" id="qrAllBtn2"><svg class="ic"><use href="#i-qr"/></svg>QR-коди всіх вебресурсів</button>
           <a class="foot-up" href="#top"><svg class="ic"><use href="#i-up"/></svg>Повернутися нагору</a>
         </div>
-        <p style="font-size:11.5px;color:#9FB8E8;margin-top:10px">У діалозі друку оберіть «Зберегти як PDF» — сторінка сформує компактну безпекову пам’ятку з алгоритмами та номерами служб.</p>
+        <p style="font-size:11.5px;color:#9FB8E8;margin-top:10px">У діалозі друку оберіть «Зберегти як PDF» — сторінка сформує безпекову пам’ятку з алгоритмами, переліком вебресурсів і QR-кодами.</p>
       </div>
     </div>
     <div class="foot-bottom">
@@ -1024,9 +1102,8 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
     </div>
   </div>
 </footer>
-</div><!-- /screen -->
+</div>
 
-<!-- ===== МОДАЛЬНЕ ВІКНО ===== -->
 <dialog class="dlg" id="dlg" aria-labelledby="dlgTitle"><div class="dlg-card" id="dlgCard"></div></dialog>
 <div class="toasts" id="toasts" aria-live="polite"></div>
 
@@ -1034,13 +1111,13 @@ footer::before{content:"";position:absolute;inset:0;opacity:.35;background-image
 (function(){
 'use strict';
 /* ================= ДОПОМІЖНЕ ================= */
-const $=(s,r)=> (r||document).querySelector(s);
-const $$=(s,r)=> Array.from((r||document).querySelectorAll(s));
-const esc=s=> String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=(s,r)=>(r||document).querySelector(s);
+const $$=(s,r)=>Array.from((r||document).querySelectorAll(s));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ic=(n,c)=>'<svg class="ic '+(c||'')+'" aria-hidden="true"><use href="#i-'+n+'"/></svg>';
 const REDUCED=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 const clone=o=>JSON.parse(JSON.stringify(o));
-const KEY='oscar27.v1';
+const KEY='oscar27.v6';
 function loadState(){try{const r=localStorage.getItem(KEY);return r?JSON.parse(r):null}catch(e){return null}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 function tween(el,to,suffix){suffix=suffix||'';if(REDUCED){el.textContent=to+suffix;return}
@@ -1048,7 +1125,127 @@ function tween(el,to,suffix){suffix=suffix||'';if(REDUCED){el.textContent=to+suf
  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=Math.round(from+(to-from)*e)+suffix;if(p<1)el._raf=requestAnimationFrame(step);else el._raf=null};
  el._raf=requestAnimationFrame(step);}
 
+/* ================= ГЕНЕРАТОР QR ================= */
+const QR=(function(){
+ const EXP=new Uint8Array(512),LOG=new Uint8Array(256);
+ (function(){let x=1;for(let i=0;i<255;i++){EXP[i]=x;LOG[x]=i;x=(x<<1)^((x&0x80)?0x11D:0)}for(let i=255;i<512;i++)EXP[i]=EXP[i-255]})();
+ const mul=(a,b)=>(a&&b)?EXP[LOG[a]+LOG[b]]:0;
+ function gen(n){let p=[1];for(let i=0;i<n;i++){const r=new Array(p.length+1).fill(0);
+  for(let j=0;j<p.length;j++){r[j]^=mul(p[j],1);r[j+1]^=mul(p[j],EXP[i])}p=r}return p}
+ function rs(data,n){const g=gen(n),r=data.concat(new Array(n).fill(0));
+  for(let i=0;i<data.length;i++){const c=r[i];if(!c)continue;for(let j=0;j<g.length;j++)r[i+j]^=mul(g[j],c)}
+  return r.slice(data.length)}
+ const RSM={1:[10,[[1,16]]],2:[16,[[1,28]]],3:[26,[[1,44]]],4:[18,[[2,32]]],5:[24,[[2,43]]],
+  6:[16,[[4,27]]],7:[18,[[4,31]]],8:[22,[[2,38],[2,39]]],9:[22,[[3,36],[2,37]]],10:[26,[[4,43],[1,44]]]};
+ const AL={1:[],2:[6,18],3:[6,22],4:[6,26],5:[6,30],6:[6,34],7:[6,22,38],8:[6,24,42],9:[6,26,46],10:[6,28,50]};
+ const cap=v=>RSM[v][1].reduce((s,g)=>s+g[0]*g[1],0);
+ const bl=n=>{let l=0;while(n){l++;n>>>=1}return l};
+ function fmtBits(mask){let d=mask<<10;while(bl(d)>=11)d^=0x537<<(bl(d)-11);return ((mask<<10)|d)^0x5412}
+ function verBits(v){let d=v<<12;while(bl(d)>=13)d^=0x1F25<<(bl(d)-13);return (v<<12)|d}
+ const MASKS=[(i,j)=>(i+j)%2===0,(i,j)=>i%2===0,(i,j)=>j%3===0,(i,j)=>(i+j)%3===0,
+  (i,j)=>(((i/2)|0)+((j/3)|0))%2===0,(i,j)=>(i*j)%2+(i*j)%3===0,
+  (i,j)=>((i*j)%2+(i*j)%3)%2===0,(i,j)=>(((i+j)%2)+((i*j)%3))%2===0];
+ function utf8(s){const o=[];for(let i=0;i<s.length;i++){let c=s.charCodeAt(i);
+  if(c<0x80)o.push(c);
+  else if(c<0x800)o.push(0xC0|(c>>6),0x80|(c&63));
+  else if(c>=0xD800&&c<=0xDBFF&&i+1<s.length){const c2=s.charCodeAt(++i),cp=0x10000+((c-0xD800)<<10)+(c2-0xDC00);
+   o.push(0xF0|(cp>>18),0x80|((cp>>12)&63),0x80|((cp>>6)&63),0x80|(cp&63))}
+  else o.push(0xE0|(c>>12),0x80|((c>>6)&63),0x80|(c&63))}return o}
+ function penalty(m,size){
+  let p=0;
+  for(let r=0;r<size;r++){let run=1;for(let c=1;c<size;c++){if(m[r][c]===m[r][c-1])run++;else{if(run>=5)p+=3+(run-5);run=1}}if(run>=5)p+=3+(run-5)}
+  for(let c=0;c<size;c++){let run=1;for(let r=1;r<size;r++){if(m[r][c]===m[r-1][c])run++;else{if(run>=5)p+=3+(run-5);run=1}}if(run>=5)p+=3+(run-5)}
+  for(let r=0;r<size-1;r++)for(let c=0;c<size-1;c++){const v=m[r][c];if(v===m[r][c+1]&&v===m[r+1][c]&&v===m[r+1][c+1])p+=3}
+  const pat=[true,false,true,true,true,false,true,false,false,false,false],rev=pat.slice().reverse();
+  const hit=get=>{let a=true,b=true;for(let k=0;k<11;k++){const v=get(k);if(v!==pat[k])a=false;if(v!==rev[k])b=false;if(!a&&!b)return false}return a||b};
+  for(let r=0;r<size;r++)for(let c=0;c+11<=size;c++){if(hit(k=>m[r][c+k]))p+=40}
+  for(let c=0;c<size;c++)for(let r=0;r+11<=size;r++){if(hit(k=>m[r+k][c]))p+=40}
+  let dark=0;for(let r=0;r<size;r++)for(let c=0;c<size;c++)if(m[r][c])dark++;
+  p+=Math.floor(Math.abs(dark*100/(size*size)-50)/5)*10;
+  return p}
+ function encode(text){
+  const bytes=utf8(text);let ver=0;
+  for(let v=1;v<=10;v++){if(Math.ceil((4+(v<10?8:16)+bytes.length*8)/8)<=cap(v)){ver=v;break}}
+  if(!ver)return null;
+  const bits=[],push=(val,len)=>{for(let i=len-1;i>=0;i--)bits.push((val>>>i)&1)};
+  push(4,4);push(bytes.length,ver<10?8:16);bytes.forEach(b=>push(b,8));
+  const total=cap(ver)*8;
+  for(let i=0;i<4&&bits.length<total;i++)bits.push(0);
+  while(bits.length%8)bits.push(0);
+  const data=[];for(let i=0;i<bits.length;i+=8){let b=0;for(let j=0;j<8;j++)b=(b<<1)|bits[i+j];data.push(b)}
+  const pads=[0xEC,0x11];let pi=0;while(data.length<cap(ver))data.push(pads[pi++%2]);
+  const ecn=RSM[ver][0],groups=RSM[ver][1],blocks=[];let off=0;
+  groups.forEach(g=>{for(let i=0;i<g[0];i++){const d=data.slice(off,off+g[1]);off+=g[1];blocks.push({d:d,e:rs(d,ecn)})}});
+  let maxD=0;blocks.forEach(b=>{if(b.d.length>maxD)maxD=b.d.length});
+  const cw=[];
+  for(let i=0;i<maxD;i++)blocks.forEach(b=>{if(i<b.d.length)cw.push(b.d[i])});
+  for(let i=0;i<ecn;i++)blocks.forEach(b=>cw.push(b.e[i]));
+  const size=17+4*ver,m=[],fx=[];
+  for(let r=0;r<size;r++){m.push(new Array(size).fill(null));fx.push(new Array(size).fill(false))}
+  const set=(r,c,v)=>{if(r<0||c<0||r>=size||c>=size)return;m[r][c]=v;fx[r][c]=true};
+  [[0,0],[size-7,0],[0,size-7]].forEach(p=>{const r0=p[0],c0=p[1];
+   for(let r=-1;r<=7;r++)for(let c=-1;c<=7;c++){
+    const dark=(r>=0&&r<=6&&(c===0||c===6))||(c>=0&&c<=6&&(r===0||r===6))||(r>=2&&r<=4&&c>=2&&c<=4);
+    set(r0+r,c0+c,dark)}});
+  const ap=AL[ver];
+  ap.forEach(r=>ap.forEach(c=>{if(m[r][c]!==null)return;
+   for(let dr=-2;dr<=2;dr++)for(let dc=-2;dc<=2;dc++)set(r+dr,c+dc,Math.abs(dr)===2||Math.abs(dc)===2||(dr===0&&dc===0))}));
+  for(let i=8;i<size-8;i++){if(m[i][6]===null)set(i,6,i%2===0);if(m[6][i]===null)set(6,i,i%2===0)}
+  const fmtCells=[];
+  for(let i=0;i<15;i++){
+   if(i<6)fmtCells.push([i,8]);else if(i<8)fmtCells.push([i+1,8]);else fmtCells.push([size-15+i,8]);
+   if(i<8)fmtCells.push([8,size-i-1]);else if(i<9)fmtCells.push([8,15-i]);else fmtCells.push([8,15-i-1]);}
+  fmtCells.push([size-8,8]);
+  fmtCells.forEach(p=>{m[p[0]][p[1]]=false;fx[p[0]][p[1]]=true});
+  function placeFormat(mm,b15){
+   for(let i=0;i<15;i++){const v=((b15>>i)&1)===1;
+    if(i<6)mm[i][8]=v;else if(i<8)mm[i+1][8]=v;else mm[size-15+i][8]=v;
+    if(i<8)mm[8][size-i-1]=v;else if(i<9)mm[8][15-i]=v;else mm[8][15-i-1]=v;}
+   mm[size-8][8]=true;}
+  if(ver>=7){const vb=verBits(ver);
+   for(let i=0;i<18;i++){const v=((vb>>i)&1)===1;set((i/3|0),i%3+size-11,v);set(i%3+size-11,(i/3|0),v)}}
+  let bitIdx=0;const totalBits=cw.length*8;let up=true;
+  for(let col=size-1;col>0;col-=2){
+   if(col===6)col--;
+   let row=up?size-1:0;
+   for(;;){
+    for(let k=0;k<2;k++){const cc=col-k;
+     if(!fx[row][cc]){let dark=false;
+      if(bitIdx<totalBits){dark=((cw[bitIdx>>3]>>(7-(bitIdx&7)))&1)===1;bitIdx++}
+      m[row][cc]=dark;}}
+    row+=up?-1:1;
+    if(row<0||row>=size)break;}
+   up=!up;}
+  let best=null,bestScore=Infinity;
+  for(let mask=0;mask<8;mask++){
+   const mm=m.map(r=>r.slice());
+   for(let r=0;r<size;r++)for(let c=0;c<size;c++)if(!fx[r][c]&&MASKS[mask](r,c))mm[r][c]=!mm[r][c];
+   placeFormat(mm,fmtBits(mask));
+   const s=penalty(mm,size);
+   if(s<bestScore){bestScore=s;best=mm}}
+  return{size:size,m:best,ver:ver}}
+ const cache={};
+ function matrix(text){if(!(text in cache))cache[text]=encode(text);return cache[text]}
+ function svg(text,px,cls){const q=matrix(text);if(!q)return '';
+  const quiet=4,total=q.size+quiet*2;let d='';
+  for(let r=0;r<q.size;r++)for(let c=0;c<q.size;c++)if(q.m[r][c])d+='M'+(c+quiet)+' '+(r+quiet)+'h1v1h-1z';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+total+' '+total+'"'+(px?' width="'+px+'" height="'+px+'"':'')+(cls?' class="'+cls+'"':'')+' shape-rendering="crispEdges" role="img" aria-label="QR-код посилання на вебресурс"><rect width="'+total+'" height="'+total+'" fill="#ffffff"/><path d="'+d+'" fill="#0F172A"/></svg>';}
+ function png(text,target,cb){const q=matrix(text);if(!q){cb(null);return}
+  const quiet=4,total=q.size+quiet*2,scale=Math.max(3,Math.floor(target/total)),px=total*scale;
+  const cv=document.createElement('canvas');cv.width=cv.height=px;const c=cv.getContext('2d');
+  if(!c){cb(null);return}
+  c.fillStyle='#ffffff';c.fillRect(0,0,px,px);c.fillStyle='#0F172A';
+  for(let r=0;r<q.size;r++)for(let col=0;col<q.size;col++)if(q.m[r][col])c.fillRect((col+quiet)*scale,(r+quiet)*scale,scale,scale);
+  if(cv.toBlob){cv.toBlob(b=>cb(b),'image/png')}
+  else{try{const du=cv.toDataURL('image/png'),bin=atob(du.split(',')[1]),arr=new Uint8Array(bin.length);
+   for(let i=0;i<bin.length;i++)arr[i]=bin.charCodeAt(i);cb(new Blob([arr],{type:'image/png'}))}catch(e){cb(null)}}}
+ return{svg:svg,png:png};
+})();
+
 /* ================= ДАНІ ================= */
+const GROUPS=['1М','1Мб','1Л','1Лб','1Ла','1Ф','1Фа','1Фб',
+ '2М','2Мб','2Л','2Лб','2Ла','2Фа','2Фб',
+ '3М','3Мб','3Л','3Лб','3Ла','3Фа','3Фб'];
 const ROLES={
  cz:{cls:'t-cz',color:'#0057B7',tint:'var(--blue-tint)',icon:'shield',tab:'Цивільний захист',tabSub:'відповідальний за ЦЗ',
   title:'Цивільний захист',sub:'Контур 1 · відповідальний за цивільний захист коледжу',
@@ -1087,17 +1284,17 @@ const ROLES={
 const BRIEFS=[
  {id:'intro',name:'Вступний',color:'#0057B7',tint:'var(--blue-tint)',icon:'shieldCheck',freq:'При прийнятті / зарахуванні',
   staff:{who:'Інженер з охорони праці (або особа, на яку наказом покладено ці обов’язки).',when:'До початку роботи: новоприйняті, відряджені, здобувачі освіти на практиці від підприємств.'},
-  students:{who:'Інженер з ОП / відповідальний за БЖД за наказом керівника закладу.',when:'На початку навчання (вересень, «тиждень безпеки») для всіх новозарахованих.'},
+  students:{who:'Інженер з ОП / відповідальний за БЖД за наказом керівника закладу.',when:'На початку навчання (вересень, «тиждень безпеки») для всіх новозарахованих груп 1М, 1Л, 1Ла, 1Ф.'},
   basis:'Закон України «Про охорону праці», ст. 18; НПАОП 0.00-4.12-05 «Типове положення про порядок проведення навчання і перевірки знань з питань охорони праці».',
   war:['Маршрути евакуації та розташування укриття — обов’язковий блок програми.','Сигнали ЦЗ «Повітряна тривога» / «Відбій» та офіційні канали сповіщення.','Правила поведінки при виявленні ВНП на території та поблизу закладу.']},
  {id:'primary',name:'Первинний',color:'#0284C7',tint:'var(--info-tint)',icon:'pin',freq:'До початку роботи в кабінеті',
   staff:{who:'Безпосередній керівник робіт (завідувач кабінету/лабораторії), який пройшов навчання і перевірку знань з ОП.',when:'На робочому місці до початку самостійної роботи; при переведенні в інший підрозділ.'},
-  students:{who:'Викладач / завідувач лабораторії перед першим заняттям у кабінеті підвищеної небезпеки.',when:'Перед першими лабораторними з фізики, хімії, медтехніки — до допуску до обладнання.'},
+  students:{who:'Викладач / завідувач лабораторії перед першим заняттям групи в кабінеті підвищеної небезпеки.',when:'Перед першими лабораторними з фізики, хімії, медтехніки — до допуску до обладнання.'},
   basis:'НПАОП 0.00-4.12-05, розділ 6 (первинний інструктаж на робочому місці).',
   war:['Електробезпека медичної апаратури: заземлення, ПЗВ, заборона перевантаження мереж.','Дії при тривозі саме з цього кабінету: маршрут, відповідальний, замикаючий групи.','Розташування аптечки, вогнегасників і засобів індивідуального захисту.']},
  {id:'repeat',name:'Повторний',color:'#16A34A',tint:'var(--green-tint)',icon:'refresh',freq:'Раз на 6 міс. / щосеместру',
   staff:{who:'Керівник робіт за програмами первинного інструктажу.',when:'Не рідше 1 разу на 6 місяців; для робіт підвищеної небезпеки — за встановленою періодичністю.'},
-  students:{who:'Викладач дисципліни / завідувач лабораторії.',when:'Щосеместру та перед кожним новим циклом лабораторних і практичних робіт.'},
+  students:{who:'Викладач дисципліни / завідувач лабораторії.',when:'Щосеместру та перед кожним новим циклом лабораторних і практичних робіт у групі.'},
   basis:'НПАОП 0.00-4.12-05, розділ 6 (повторний інструктаж).',
   war:['Оновлення маршрутів після змін обстановки, ремонтів чи переобладнання укриття.','Розбір типових помилок під час навчальних евакуацій закладу.','Актуалізація номерів екстрених служб і каналів оповіщення.']},
  {id:'unsched',name:'Позаплановий',color:'#EA580C',tint:'var(--orange-tint)',icon:'alert',freq:'За подією — негайно',
@@ -1122,7 +1319,7 @@ const CHK={
   {t:'Підтвердити сигнал тривоги',d:'Сирена / гучномовець / офіційний застосунок «Повітряна тривога». Діємо за сигналом, не чекаємо «другого підтвердження».'},
   {t:'Знеструмити кабінет, зачинити вікна',d:'За можливості вимкнути прилади та освітлення. Ліфтом не користуватися.'},
   {t:'Організовано прямувати в укриття',d:'Маршрут за схемою евакуації, без паніки й бігу; викладач веде групу, староста замикає колону.'},
-  {t:'Перекличка в укритті',d:'Староста перевіряє всіх за списком і доповідає викладачу про присутніх та відсутніх.'},
+  {t:'Перекличка в укритті',d:'Староста перевіряє всіх за списком групи і доповідає викладачу про присутніх та відсутніх.'},
   {t:'Розміститися безпечно',d:'Подалі від входу та вікон, уздовж капітальних стін; вода й аптечка — поруч.'},
   {t:'Доповісти відповідальному за ЦЗ',d:'Через старосту / чат чергових: група, укриття, кількість присутніх, потреби.'},
   {t:'Залишатися до офіційного відбою',d:'Стежити лише за офіційними каналами. Не поширювати чутки та не знімати роботу ППО.'},
@@ -1146,176 +1343,134 @@ const CHK={
 };
 const CASES=[
  {id:'mine',n:1,tag:'Мінна безпека',color:'#DC2626',tint:'var(--red-tint)',icon:'alert',
-  title:'Невідомий предмет на шляху до укриття',
-  desc:'Група прямує до укриття під час тривоги й помічає підозрілий предмет на стежці.',
+  title:'Невідомий предмет на шляху до укриття',desc:'Група прямує до укриття під час тривоги й помічає підозрілий предмет на стежці.',
   place:'Територія коледжу',time:'Повітряна тривога',
   steps:[
-   {q:'Ви за 10 метрів помітили на стежці невідомий предмет, схожий на міну, частково прикритий листям. Ваша перша дія?',
-    ok:1,tag:'БЖД · мінна безпека',
+   {q:'Ви за 10 метрів помітили на стежці невідомий предмет, схожий на міну, частково прикритий листям. Ваша перша дія?',ok:1,tag:'БЖД · мінна безпека',
     why:'Принцип «Не підходь! Не чіпай! Не панікуй!»: будь-який невідомий предмет вважається вибухонебезпечним. Зупинити групу голосом — єдина дія, яка не наближає людей до загрози. Наближення, дотик чи фото зблизька смертельно небезпечні.',
-    opts:[
-     {t:'Обережно підійти й розгледіти предмет, щоб точно визначити, що це',w:'Хибно: наближення до ВНП — головна причина уражень; міна може спрацювати від кроку чи вібрації.'},
+    opts:[{t:'Обережно підійти й розгледіти предмет, щоб точно визначити, що це',w:'Хибно: наближення до ВНП — головна причина уражень; міна може спрацювати від кроку чи вібрації.'},
      {t:'Негайно зупинити групу голосом, не наближатися, попередити всіх',w:'Правильно: зупинка на місці й голосове попередження не створюють додаткового ризику.'},
      {t:'Підійти на 2–3 метри й сфотографувати предмет для викладача',w:'Хибно: «кілька метрів» — усе ще зона ураження; фото роблять лише з безпечної відстані.'},
      {t:'Прикрити предмет землею, щоб ніхто не наступив',w:'Хибно: будь-який дотик чи навантаження на ВНП може спричинити детонацію.'}]},
-   {q:'Як продовжити рух до укриття?',
-    ok:2,tag:'ЦЗ · маршрутизація',
+   {q:'Як продовжити рух до укриття?',ok:2,tag:'ЦЗ · маршрутизація',
     why:'Безпечним вважається лише перевірений маршрут. Узбіччя, трава й «короткі шляхи» можуть бути міновані; повертатися слід власними слідами. Панічний розбіг урізнобіч збільшує ризик у рази.',
-    opts:[
-     {t:'Обійти предмет по стежці за 5 метрів від нього',w:'Хибно: 5 м — у зоні ураження більшості протипіхотних мін; обхід невідомою ділянкою не перевірений.'},
+    opts:[{t:'Обійти предмет по стежці за 5 метрів від нього',w:'Хибно: 5 м — у зоні ураження більшості протипіхотних мін; обхід невідомою ділянкою не перевірений.'},
      {t:'Швидко пробігти повз предмет по одному',w:'Хибно: біг збільшує навантаження на ґрунт і не зменшує зону ураження.'},
      {t:'Повернутися перевіреною дорогою, якою прийшли, та обрати інший шлях або найближче укриття',w:'Правильно: рух лише перевіреною ділянкою, колоною, без паніки.'},
      {t:'Розбігтися врізнобіч через газон — хто як зможе',w:'Хибно: газон і узбіччя не перевірені; розосередження без маршруту — найгірший сценарій.'}]},
-   {q:'Кому і як повідомити про знахідку?',
-    ok:0,tag:'ЦЗ · оповіщення служб',
+   {q:'Кому і як повідомити про знахідку?',ok:0,tag:'ЦЗ · оповіщення служб',
     why:'101 / 102 / 112 — виклик ДСНС або поліції; телефонувати лише відійшовши на безпечну відстань (радіосигнал може спровокувати окремі підривники). Далі — керівництву та відповідальному за ЦЗ, щоб заклад заблокував небезпечну ділянку.',
-    opts:[
-     {t:'Відійти на безпечну відстань і зателефонувати 101/102, назвати місце та прикмети; повідомити керівництво',w:'Правильно: повний ланцюг оповіщення — служби + заклад.'},
+    opts:[{t:'Відійти на безпечну відстань і зателефонувати 101/102, назвати місце та прикмети; повідомити керівництво',w:'Правильно: повний ланцюг оповіщення — служби + заклад.'},
      {t:'Написати в чат групи й чекати реакції одногрупників',w:'Хибно: чат не є каналом екстреного оповіщення; загроза лишається без реагування.'},
      {t:'Після відбою тривоги спробувати самостійно прибрати предмет',w:'Категорично хибно: знешкодження ВНП — виключно робота саперів ДСНС.'},
      {t:'Повідомити лише охоронця на вході й розійтися по заняттях',w:'Недостатньо: без виклику 101/102 ділянку не обстежать; люди залишаться в небезпеці.'}]}]},
  {id:'shell',n:2,tag:'Обстріл / вибух',color:'#475569',tint:'var(--slate-tint)',icon:'wind',
-  title:'Вибухи поблизу: «дві стіни», скло і паніка',
-  desc:'Тривога застала заняття на третьому поверсі, вибухи чути зовсім поруч.',
+  title:'Вибухи поблизу: «дві стіни», скло і паніка',desc:'Тривога застала заняття на третьому поверсі, вибухи чути зовсім поруч.',
   place:'3-й поверх корпусу',time:'Вибухи поблизу',
   steps:[
-   {q:'Спуститися в укриття вже немає часу. Де розмістити групу?',
-    ok:2,tag:'БЖД · правило двох стін',
+   {q:'Спуститися в укриття вже немає часу. Де розмістити групу?',ok:2,tag:'БЖД · правило двох стін',
     why:'Правило «двох стін»: перша стіна бере на себе удар, друга — уламки та осколки. Коридор без вікон між двома капітальними стінами — найбезпечніше місце поверху. Вікна, сходові клітки зі склом і балкони — зони підвищеного ризику.',
-    opts:[
-     {t:'Біля вікон — щоб бачити, що відбувається',w:'Хибно: скло та уламки — основне джерело травм під час вибуху.'},
+    opts:[{t:'Біля вікон — щоб бачити, що відбувається',w:'Хибно: скло та уламки — основне джерело травм під час вибуху.'},
      {t:'На сходах уздовж зовнішньої стіни',w:'Хибно: сходові клітки часто засклені й руйнуються; зовнішня стіна — перша, а не друга.'},
      {t:'У коридорі за правилом «двох стін», подалі від скла',w:'Правильно: між людиною і вулицею щонайменше дві капітальні стіни.'},
      {t:'Вийти на балкон і оцінити обстановку',w:'Хибно: відкритий простір без жодного захисту від уламків і хвилі.'}]},
-   {q:'Як захистити групу від скла та уламків просто зараз?',
-    ok:0,tag:'БЖД · захист від уламків',
+   {q:'Як захистити групу від скла та уламків просто зараз?',ok:0,tag:'БЖД · захист від уламків',
     why:'Уламки скла травмують частіше за саму хвилю. Люди — нижче рівня підвіконня, спиною до вікон, голову прикрити руками, рот злегка відкритий (захист барабанних перетинок). Знімання вибухів і роботи ППО — заборонено: це і ризик, і допомога ворогу.',
-    opts:[
-     {t:'Відвести всіх від вікон, присісти/лягти нижче підвіконня, голову прикрити руками, рот злегка відкрити',w:'Правильно: мінімум силуету, максимум захисту голови та слуху.'},
+    opts:[{t:'Відвести всіх від вікон, присісти/лягти нижче підвіконня, голову прикрити руками, рот злегка відкрити',w:'Правильно: мінімум силуету, максимум захисту голови та слуху.'},
      {t:'Відчинити вікна, «щоб скло не вибило»',w:'Хибно: відчинене вікно не рятує від уламків; наближатися до вікон не можна.'},
      {t:'Стояти в повен зріст біля скляної шафи з реактивами',w:'Хибно: скло шафи + реактиви — подвійна небезпека.'},
      {t:'Знімати вибухи на телефон для новин',w:'Хибно: час біля вікон і публікація наслідків ударів — заборонені й небезпечні.'}]},
-   {q:'У групі паніка: одна здобувачка освіти плаче, хтось кричить. Ваші дії як викладача?',
-    ok:3,tag:'Психологія · стабілізація групи',
+   {q:'У групі паніка: одна здобувачка освіти плаче, хтось кричить. Ваші дії як викладача?',ok:3,tag:'Психологія · стабілізація групи',
     why:'Паніку гасять простими чіткими командами спокійним голосом: «сіли — дихаємо — я поруч». Дихальна вправа «квадрат» (4-4-4-4), розподіл ролей (староста — перекличка) повертають керованість. Після вибуху — обов’язковий огляд на поранення: адреналін маскує біль.',
-    opts:[
-     {t:'Голосно крикнути «замовкніть усі негайно»',w:'Хибно: крик дорослого підсилює паніку й не дає алгоритму дій.'},
+    opts:[{t:'Голосно крикнути «замовкніть усі негайно»',w:'Хибно: крик дорослого підсилює паніку й не дає алгоритму дій.'},
      {t:'Дозволити всім одночасно телефонувати рідним',w:'Хибно: перевантажений зв’язок і хаос; спершу — безпека та перекличка.'},
      {t:'Ігнорувати емоції — «самі заспокояться»',w:'Хибно: некерована паніка призводить до самовільних виходів з укриття.'},
      {t:'Спокійним голосом дати короткі команди, дихання «квадрат», старості — перекличку; після — огляд на поранення',w:'Правильно: керованість + фізіологічне заспокоєння + контроль травм.'}]}]},
  {id:'rad',n:3,tag:'Радіаційна небезпека',color:'#C026D3',tint:'var(--magenta-tint)',icon:'rad',
-  title:'Радіаційна аварія: герметизація та калій йодид',
-  desc:'Офіційне повідомлення про аварію на АЕС. Ви з групою — у лабораторії фармації.',
+  title:'Радіаційна аварія: герметизація та калій йодид',desc:'Офіційне повідомлення про аварію на АЕС. Ви з групою — у лабораторії фармації.',
   place:'Лабораторія фармації',time:'Офіційне повідомлення',
   steps:[
-   {q:'Які першочергові дії після офіційного повідомлення про радіаційну аварію?',
-    ok:1,tag:'БЖД · shelter-in-place',
+   {q:'Які першочергові дії після офіційного повідомлення про радіаційну аварію?',ok:1,tag:'БЖД · shelter-in-place',
     why:'«Укриття в приміщенні»: зачинити вікна й двері, вимкнути вентиляцію та кондиціонери, ущільнити щілини вологою тканиною — це різко зменшує надходження радіоактивного пилу в легені. Евакуація — лише за офіційною вказівкою, коли відомі напрямок і час.',
-    opts:[
-     {t:'Негайно евакуювати всіх на відкритий простір за місто',w:'Хибно: без офіційного маршруту люди потраплять під слід хмари; авто не захищає від пилу.'},
+    opts:[{t:'Негайно евакуювати всіх на відкритий простір за місто',w:'Хибно: без офіційного маршруту люди потраплять під слід хмари; авто не захищає від пилу.'},
      {t:'Герметизувати приміщення: вікна, двері, вентиляція вимкнена, щілини — вологою тканиною; слухати офіційні канали',w:'Правильно: захист від вдихання радіоактивних частинок — пріоритет №1.'},
      {t:'Відчинити вікна для провітрювання, «щоб не накопичилось»',w:'Хибно: провітрювання затягує забруднене повітря всередину.'},
      {t:'Вийти на дах і візуально оцінити хмару',w:'Хибно: радіаційний слід невидимий; людина на відкритому просторі отримує дозу.'}]},
-   {q:'Калій йодид: коли, кому і в якій дозі? (Ключове для фармацевтів!)',
-    ok:2,tag:'Фармація · йодна профілактика',
+   {q:'Калій йодид: коли, кому і в якій дозі? (Ключове для фармацевтів!)',ok:2,tag:'Фармація · йодна профілактика',
     why:'КІ приймають ЛИШЕ за офіційним розпорядженням при загрозі радіоактивного йоду-131: він насичує щитоподібну залозу стабільним йодом. Дози КІ (рекомендації МОЗ/ВООЗ): дорослі та діти старше 12 р. — 125 мг; 3–12 р. — 65 мг; 1 міс.–3 р. — 32 мг; до 1 міс. — 16 мг одноразово під контролем лікаря. Протипоказання: алергія на йод, окремі захворювання щитоподібної залози. Спиртовий йод всередину — опіки; «йодна сітка» не працює.',
-    opts:[
-     {t:'Приймати всім щодня «про запас», поки триває тривога',w:'Хибно: перевантаження щитоподібної залози; повторні дози — лише за розпорядженням.'},
+    opts:[{t:'Приймати всім щодня «про запас», поки триває тривога',w:'Хибно: перевантаження щитоподібної залози; повторні дози — лише за розпорядженням.'},
      {t:'Замінити таблетки спиртовим розчином йоду або «йодною сіткою»',w:'Небезпечно: спиртовий йод всередину спричиняє опіки; сітка не має доведеної дії.'},
      {t:'Лише за офіційним розпорядженням: дорослим і дітям старше 12 років — 125 мг КІ, з урахуванням протипоказань',w:'Правильно: своєчасність (до/на початку надходження I-131) + вікова доза + протипоказання.'},
      {t:'Дати подвійну дозу «для надійності»',w:'Хибно: подвійна доза не підсилює захист, але підвищує ризик побічних реакцій.'}]},
-   {q:'Побут і гігієна, поки група перебуває в герметизованому приміщенні?',
-    ok:0,tag:'Медицина · дезактивація',
+   {q:'Побут і гігієна, поки група перебуває в герметизованому приміщенні?',ok:0,tag:'Медицина · дезактивація',
     why:'Проста дезактивація знімає до 90% забруднення: верхній одяг і взуття — біля входу в пакет, руки й відкриті ділянки — вода з милом. Продукти — лише в герметичній упаковці, вода — із закритих джерел. Дощ не «знезаражує» територію.',
-    opts:[
-     {t:'Вологе прибирання; одяг і взуття з вулиці — в пакет біля входу; мити руки; їжа — в герметичній упаковці, вода — із закритих джерел',w:'Правильно: базовий санітарний контур захисту від радіоактивного пилу.'},
+    opts:[{t:'Вологе прибирання; одяг і взуття з вулиці — в пакет біля входу; мити руки; їжа — в герметичній упаковці, вода — із закритих джерел',w:'Правильно: базовий санітарний контур захисту від радіоактивного пилу.'},
      {t:'Їсти свіжі овочі та зелень із городу — «вони ж натуральні»',w:'Хибно: відкритий ґрунт і листя накопичують радіонукліди першими.'},
      {t:'Провітрювати приміщення щогодини для свіжості',w:'Хибно: зриває герметизацію — головний захисний захід.'},
      {t:'Після дощу виходити без захисту: «дощ змив радіацію»',w:'Хибно: дощ лише перерозподіляє забруднення; офіційного дозволу це не замінює.'}]}]},
  {id:'chem',n:4,tag:'Хімічна загроза',color:'#0D9488',tint:'var(--teal-tint)',icon:'drop',
-  title:'Викид аміаку: напрямок виходу і захист дихання',
-  desc:'Аварія з викидом аміаку за 400 м від коледжу, вітер — у бік корпусу.',
+  title:'Викид аміаку: напрямок виходу і захист дихання',desc:'Аварія з викидом аміаку за 400 м від коледжу, вітер — у бік корпусу.',
   place:'400 м від місця аварії',time:'Вітер у бік закладу',
   steps:[
-   {q:'Куди виводити групу?',
-    ok:1,tag:'БЖД · напрямки евакуації',
+   {q:'Куди виводити групу?',ok:1,tag:'БЖД · напрямки евакуації',
     why:'Вихід — перпендикулярно до напрямку вітру, на навітряну сторону, оминаючи низини. Аміак легший за повітря і піднімається (при укритті в будівлі — нижні поверхи); хлор важчий і стікає в підвали та низини (для хлору — верхні поверхи). Рух «за хмарою» чи в низину — помилка.',
-    opts:[
-     {t:'За вітром, слідом за хмарою — вона швидко розсіється',w:'Хибно: група залишиться в зоні ураження на всьому шляху.'},
+    opts:[{t:'За вітром, слідом за хмарою — вона швидко розсіється',w:'Хибно: група залишиться в зоні ураження на всьому шляху.'},
      {t:'Перпендикулярно до напрямку вітру, на навітряну сторону, оминаючи низини',w:'Правильно: найшвидший вихід із плями забруднення.'},
      {t:'Сховатися в підвалі незалежно від речовини',w:'Хибно для хлору: важкий газ накопичується в підвалах; для аміаку нижні поверхні прийнятні, але вихід із зони — надійніше.'},
      {t:'Чекати на вулиці, поки хмара мине',w:'Хибно: очікування в зоні — це набрана доза ураження дихальних шляхів.'}]},
-   {q:'Підручні засоби захисту органів дихання: що змочити ватно-марлеву пов’язку?',
-    ok:3,tag:'БЖД + фармація · нейтралізація',
+   {q:'Підручні засоби захисту органів дихання: що змочити ватно-марлеву пов’язку?',ok:3,tag:'БЖД + фармація · нейтралізація',
     why:'Аміак — лужний газ: пов’язку змочують 2% розчином лимонної або оцтової кислоти. Хлор — кислотний газ: 2% розчин питної соди. Це знання «з полиці фармації»: слабка кислота проти лугу, слабка основа проти кислоти. Вода допомагає гірше; суха пов’язка газ не затримує.',
-    opts:[
-     {t:'Суха марлева пов’язка у 2 шари',w:'Недостатньо: суха тканина майже не затримує гази.'},
+    opts:[{t:'Суха марлева пов’язка у 2 шари',w:'Недостатньо: суха тканина майже не затримує гази.'},
      {t:'Змочити чистою водою — універсально для будь-якого газу',w:'Частково допомагає, але значно слабше за цільову нейтралізацію кислотою/содою.'},
      {t:'При аміаку змочити розчином соди, при хлорі — оцтом',w:'Переплутано навпаки: сода — проти хлору, слабка кислота — проти аміаку.'},
      {t:'При аміаку — 2% розчин лимонної/оцтової кислоти; при хлорі — 2% розчин питної соди',w:'Правильно: хімічна нейтралізація під конкретну речовину.'}]},
-   {q:'У здобувача освіти сльозотеча, різь в очах, кашель і задуха — схоже на ураження аміаком. Допомога?',
-    ok:0,tag:'Медицина · ураження аміаком',
+   {q:'У здобувача освіти сльозотеча, різь в очах, кашель і задуха — схоже на ураження аміаком. Допомога?',ok:0,tag:'Медицина · ураження аміаком',
     why:'Винести на чисте повітря, промити очі й рот чистою водою, забезпечити спокій, тепло й напівсидяче положення, викликати 103. Нашатир — це той самий аміак: він погіршить стан. ШВЛ «рот у рот» без захисту при хімічному ураженні небезпечне для рятівника.',
-    opts:[
-     {t:'Чисте повітря, промити очі й рот водою, спокій і тепло, викликати 103',w:'Правильно: припинення надходження + змивання + швидка передача медикам.'},
+    opts:[{t:'Чисте повітря, промити очі й рот водою, спокій і тепло, викликати 103',w:'Правильно: припинення надходження + змивання + швидка передача медикам.'},
      {t:'Дати вдихнути нашатирний спирт «для бадьорості»',w:'Небезпечно: нашатир — розчин аміаку; посилює ураження дихальних шляхів.'},
      {t:'Зробити штучне дихання «рот у рот» без жодного захисту',w:'Небезпечно для рятівника: залишки хімічної речовини на шкірі й у видиху постраждалого.'},
      {t:'Зачекати «само мине», аміак же не смертельний',w:'Хибно: набряк дихальних шляхів може розвиватися відкладено — потрібен нагляд медиків.'}]}]},
  {id:'fire',n:5,tag:'Електро- та пожежна безпека',color:'#EA580C',tint:'var(--orange-tint)',icon:'bolt',
-  title:'Займання приладу в медкабінеті',
-  desc:'Під час лабораторної з сухожарової шафи йде дим, видно іскри. Прилад під напругою.',
+  title:'Займання приладу в медкабінеті',desc:'Під час лабораторної з сухожарової шафи йде дим, видно іскри. Прилад під напругою.',
   place:'Кабінет медичної апаратури',time:'Лабораторна робота',
   steps:[
-   {q:'Перша дія, коли задимив увімкнений прилад?',
-    ok:2,tag:'ОП · електробезпека',
+   {q:'Перша дія, коли задимив увімкнений прилад?',ok:2,tag:'ОП · електробезпека',
     why:'Пріоритет — знеструмлення: вимикач/вилка (якщо безпечно) або автомат у щитку. Паралельно — виведення групи та виклик 101. Вода на струмопровідні частини = ураження струмом; мокрі руки біля вилки — те саме.',
-    opts:[
-     {t:'Залити прилад водою з-під крана',w:'Категорично хибно: вода проводить струм — ураження рятівника та розтікання струму.'},
+    opts:[{t:'Залити прилад водою з-під крана',w:'Категорично хибно: вода проводить струм — ураження рятівника та розтікання струму.'},
      {t:'Висмикнути шнур мокрими руками',w:'Небезпечно: волога різко знижує опір шкіри — удар струмом.'},
      {t:'Знеструмити (вимикач/автомат у щитку), вивести групу, викликати 101',w:'Правильно: знеструмлення знімає і причину, і ризик гасіння.'},
      {t:'Відчинити вікна й продовжити заняття — «трохи диму не страшно»',w:'Хибно: приплив кисню посилює горіння; іскри — це вже відкрита загроза.'}]},
-   {q:'Яким вогнегасником гасити електроприлад, що міг лишитися під напругою до 1000 В?',
-    ok:1,tag:'ОП · засоби гасіння',
+   {q:'Яким вогнегасником гасити електроприлад, що міг лишитися під напругою до 1000 В?',ok:1,tag:'ОП · засоби гасіння',
     why:'Вуглекислотний (ВВК) — не проводить струм, не псує медичну апаратуру, допустимий до 1000 В; порошковий (ОП) теж допустимий, але псує обладнання й погіршує дихання в приміщенні. Пінні та водяні — струмопровідні, заборонені під напругою.',
-    opts:[
-     {t:'Повітряно-пінний — піна добре збиває полум’я',w:'Заборонено під напругою: піна на водній основі проводить струм.'},
+    opts:[{t:'Повітряно-пінний — піна добре збиває полум’я',w:'Заборонено під напругою: піна на водній основі проводить струм.'},
      {t:'Вуглекислотний (ВВК) — оптимально для медкабінету; порошковий (ОП) — як резерв',w:'Правильно: CO₂ безпечний для людей в обсязі кімнати та для апаратури.'},
      {t:'Водяний струменевий — вода є в кожній лабораторії',w:'Заборонено під напругою: струмінь води — провідник до тіла рятівника.'},
      {t:'Накрити мокрим ганчір’ям, не вимикаючи прилад',w:'Небезпечно: волога тканина на живому приладі — шлях струму через руки.'}]},
-   {q:'Техніка гасіння та завершення інциденту?',
-    ok:3,tag:'ОП · тактика + розбір',
+   {q:'Техніка гасіння та завершення інциденту?',ok:3,tag:'ОП · тактика + розбір',
     why:'Гасити від виходу, спиною до шляху евакуації, короткими подачами в осередок; раструб ВВК не торкатися рукою (до −70 °C). Після гасіння CO₂ — провітрити (витісняє кисень). Далі — доповідь інженеру з ОП, позаплановий інструктаж групи, прилад — на перевірку сервісом, а не «увімкнути й перевірити».',
-    opts:[
-     {t:'Гасити, стоячи в глибині задимленої кімнати, струмінь — у верх полум’я',w:'Хибно: перекритий шлях відходу і неефективна точка подачі.'},
+    opts:[{t:'Гасити, стоячи в глибині задимленої кімнати, струмінь — у верх полум’я',w:'Хибно: перекритий шлях відходу і неефективна точка подачі.'},
      {t:'Витратити весь вогнегасник у закритій коморі без вентиляції',w:'Небезпечно: висока концентрація CO₂ у малому об’ємі — ризик задухи.'},
      {t:'Одразу знову ввімкнути прилад — «перевірити, чи працює»',w:'Хибно: причина не усунена; повторне займання гарантоване.'},
      {t:'Від виходу, короткими подачами в осередок; не торкатися раструба; провітрити; доповідь інженеру з ОП + позаплановий інструктаж',w:'Правильно: безпечна тактика + організаційне закриття інциденту.'}]}]},
  {id:'med',n:6,tag:'Домедична допомога',color:'#0057B7',tint:'var(--blue-tint)',icon:'medcross',
-  title:'Масивна кровотеча: протокол MARCH',
-  desc:'Після вибуху до укриття зайшла постраждала людина з уламковим пораненням стегна.',
+  title:'Масивна кровотеча: протокол MARCH',desc:'Після вибуху до укриття зайшла постраждала людина з уламковим пораненням стегна.',
   place:'Укриття коледжу',time:'Після вибуху',
   steps:[
-   {q:'Яскраво-червона кров пульсує й швидко просочує одяг. З чого почати?',
-    ok:1,tag:'MARCH · безпека рятівника',
+   {q:'Яскраво-червона кров пульсує й швидко просочує одяг. З чого почати?',ok:1,tag:'MARCH · безпека рятівника',
     why:'Перед будь-яким контактом — безпека рятівника: немає повторної загрози, ВНП, обвалу; рукавички (біобезпека). Правило тактичної медицини: мертвий рятівник не врятує нікого. Лише після оцінки сцени — перехід до пункту M (Massive hemorrhage).',
-    opts:[
-     {t:'Одразу туго забинтувати рану поверх одягу',w:'Хибно: пов’язка не спиняє артеріальну кровотечу з кінцівки; і безпека сцени ще не оцінена.'},
+    opts:[{t:'Одразу туго забинтувати рану поверх одягу',w:'Хибно: пов’язка не спиняє артеріальну кровотечу з кінцівки; і безпека сцени ще не оцінена.'},
      {t:'Переконатися у власній безпеці, одягнути рукавички, оцінити обстановку — потім контакт із постраждалою',w:'Правильно: безпека сцени та ЗІЗ — завжди крок «нуль».'},
      {t:'Почати штучне дихання',w:'Хибно: постраждала при свідомості й дихає; загроза №1 — кровотеча, не дихання.'},
      {t:'Дати води й посадити зручніше',w:'Хибно: втрачається час; при крововтраті пити не дають (можливі операція й блювання).'}]},
-   {q:'Кровотеча з стегна масивна. Наступний крок за MARCH?',
-    ok:0,tag:'MARCH · M — турнікет',
+   {q:'Кровотеча з стегна масивна. Наступний крок за MARCH?',ok:0,tag:'MARCH · M — турнікет',
     why:'Турнікет/джгут — високо на кінцівку («high and tight», 5–7 см вище рани, не на суглоб), поверх одягу, затягнути ДО зупинки кровотечі; записати час накладання. Біль — очікуваний і не привід послаблювати. Якщо кров не спинилась — другий турнікет вище першого.',
-    opts:[
-     {t:'Турнікет високо на стегно поверх одягу, затягнути до зупинки кровотечі, записати час',w:'Правильно: масивна кровотеча з кінцівки спиняється турнікетом за десятки секунд.'},
+    opts:[{t:'Турнікет високо на стегно поверх одягу, затягнути до зупинки кровотечі, записати час',w:'Правильно: масивна кровотеча з кінцівки спиняється турнікетом за десятки секунд.'},
      {t:'Пальцеве притискання артерії й чекати 103 без турнікета',w:'Ненадійно: притискання виснажує рятівника й не контролює кровотечу під час евакуації.'},
      {t:'Промити рану водою та накласти чисту пов’язку',w:'Хибно: промивання не спиняє артеріальну кровотечу — час іде на порятунок життя.'},
      {t:'Накласти джгут на шию, «щоб кров не йшла до ноги»',w:'Категорично хибно: джгут на шию — задушення; турнікети лише на кінцівки.'}]},
-   {q:'Кровотечу спинено. Що далі за протоколом?',
-    ok:2,tag:'MARCH · A-R-C-H',
+   {q:'Кровотечу спинено. Що далі за протоколом?',ok:2,tag:'MARCH · A-R-C-H',
     why:'Далі за MARCH: A (airway) — дихальні шляхи, R (respiration) — дихання, C (circulation) — інші кровотечі й ознаки шоку, H (hypothermia/head) — зігріти термоковдрою: переохолодження погіршує згортання крові. Турнікет не послаблювати, час передачі — медикам 103. Алкоголь «для зігріву» заборонений.',
-    opts:[
-     {t:'Відпустити постраждалу додому — кровотеча ж спинена',w:'Небезпечно: попереду шок, приховані поранення; потрібна евакуація медиками.'},
+    opts:[{t:'Відпустити постраждалу додому — кровотеча ж спинена',w:'Небезпечно: попереду шок, приховані поранення; потрібна евакуація медиками.'},
      {t:'Послабити турнікет, «щоб нога дихала»',w:'Категорично хибно: послаблення відновлює смертельну кровотечу; знімає лише медик.'},
      {t:'Перевірити дихальні шляхи й дихання, інші кровотечі, зігріти термоковдрою, контроль свідомості, передати 103 із часом турнікета',w:'Правильно: повний цикл A-R-C-H і безперервність передачі.'},
      {t:'Дати алкоголь «зігрітися й заспокоїтись»',w:'Заборонено: алкоголь розширює судини, погіршує стан і взаємодіє з препаратами.'}]}]}
@@ -1370,22 +1525,48 @@ const REF_ART={
  mineSign:'<svg viewBox="0 0 96 96"><path d="M48 8L92 84H4z" fill="#fff" stroke="#DC2626" stroke-width="6" stroke-linejoin="round"/><circle cx="48" cy="46" r="12" fill="#fff" stroke="#0F172A" stroke-width="3.2"/><circle cx="43.5" cy="44" r="2.8" fill="#0F172A"/><circle cx="52.5" cy="44" r="2.8" fill="#0F172A"/><path d="M44 53v4M48 54v4M52 53v4" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/><path d="M32 62l32-13M32 49l32 13" stroke="#0F172A" stroke-width="3.2" stroke-linecap="round"/><rect x="26" y="68" width="44" height="11" rx="3" fill="#DC2626"/><text x="48" y="76.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.5" font-weight="800" fill="#fff" letter-spacing="1">МІНИ</text></svg>'
 };
 const RES=[
- {id:'minePortal',title:'Інтерактивний портал з мінної безпеки',tag:'Вебпортал · тренажери',icon:'alert',grad:'linear-gradient(135deg,#DC2626,#B45309)',
-  desc:'«Не підходь! Не чіпай! Не панікуй!» — розпізнавання ВНП, безпечні маршрути та пам’ятки для груп і кураторів.',
-  inside:['Тренажер «Впізнай ВНП» з ілюстраціями та розбором помилок','Друковані пам’ятки для стендів і класних годин','Маршрутні листи «дім — коледж — укриття»','Тести для груп з автоматичною перевіркою'],
-  aud:['Здобувачі освіти','Куратори груп'],goto:'#reference',gotoLabel:'Відкрити довідник ВНП',status:'Впроваджено'},
- {id:'physLab',title:'Віртуальна лабораторія з фізики та електробезпеки',tag:'Симуляції · лабораторні',icon:'bolt',grad:'linear-gradient(135deg,#0057B7,#0284C7)',
-  desc:'Фізика, що рятує: струм через тіло людини, заземлення медичної апаратури, ПЗВ і навантаження мереж — у безпечних симуляціях.',
-  inside:['Симуляція «Струм через тіло: опір, напруга, час»','Дослідження ПЗВ та заземлення медичної апаратури','Розрахунок навантаження мережі кабінету','Протоколи віртуальних робіт з автоперевіркою'],
-  aud:['Медсестринство','Фармація'],goto:'#simulator',gotoLabel:'До кейса електробезпеки',status:'У дії з 2023'},
- {id:'eduPortal',title:'Виховний вебпортал «Територія гідності»',tag:'Виховна робота · онлайн',icon:'heart',grad:'linear-gradient(135deg,#F59E0B,#FBBF24)',
-  desc:'Вебквести, онлайн-зустрічі з рятувальниками та матеріали до Дня цивільного захисту — виховання гідності й відповідальності.',
-  inside:['Вебквести з історії та символіки України','Онлайн-зустрічі з рятувальниками ДСНС','Матеріали до Дня ЦЗ і тижня безпеки','Проєкти самоврядування здобувачів освіти'],
-  aud:['Усі спеціальності','Самоврядування'],goto:'#model',gotoLabel:'До триєдиної моделі',status:'Оновлено 2026'},
- {id:'thisPage',title:'Цифрова сторінка «Безпечний освітній простір»',tag:'Цей проєкт · офлайн',icon:'shieldCheck',grad:'linear-gradient(135deg,#1E40AF,#7C3AED)',
-  desc:'Автономний HTML-застосунок, який ви зараз переглядаєте: модель, конструктор інструктажів, 6 кейсів, довідник і друкована пам’ятка.',
-  inside:['Працює офлайн, без зовнішніх бібліотек','Тренажер на 180 балів із локальним збереженням','Чек-листи з індикацією прогресу','Версія для друку / збереження у PDF'],
-  aud:['Журі конкурсу','Колеги-педагоги'],goto:'#simulator',gotoLabel:'Почати тренажер',status:'ОСКАР–2027'}
+ {id:'vognegasnik',n:1,title:'Інтерактивний посібник «Вогнегасники та первинні засоби пожежогасіння»',
+  tag:'Пожежна безпека · посібник',icon:'flame',grad:'linear-gradient(135deg,#DC2626,#F59E0B)',status:'Опубліковано',
+  desc:'Класифікація вогнегасників (порошкові, вуглекислотні, водопінні), правила вибору за класом пожежі та покроковий алгоритм застосування під час займання.',
+  url:'https://anikushinroman-commits.github.io/vognegasnik/',
+  aud:['Здобувачі освіти','Працівники коледжу'],
+  inside:['Типи вогнегасників і їх маркування: ВВК, порошкові, водопінні','Класи пожеж A, B, C, D, E та відповідність засобів гасіння','Покроковий алгоритм застосування вогнегасника під час займання','Первинні засоби пожежогасіння: кошма, пісок, вода — де і коли допустимі'],
+  goto:'#simulator',gotoLabel:'Кейс «Займання приладу»'},
+ {id:'minnabezpeka',n:2,title:'Інформаційний вебпортал «Мінна безпека»',
+  tag:'Мінна безпека · портал',icon:'alert',grad:'linear-gradient(135deg,#B91C1C,#7F1D1D)',status:'Опубліковано',
+  desc:'Види вибухонебезпечних предметів, правила безпечної поведінки та чіткий алгоритм дій у разі їх виявлення.',
+  url:'https://anikushinroman-commits.github.io/minnabezpeka/',
+  aud:['Здобувачі освіти','Куратори груп'],
+  inside:['Ілюстрована класифікація ВНП: міни, касетні елементи, розтяжки, нерозірвані боєприпаси','Правило «Не підходь! Не чіпай! Не панікуй!» у форматі пам’ятки','Алгоритм дій при виявленні предмета та порядок виклику служб 101 / 102','Маршрути безпечного руху й заборонені зони поблизу закладу'],
+  goto:'#reference',gotoLabel:'Довідник ВНП і знаків'},
+ {id:'povitryanatrivoga',n:3,title:'Інтерактивна пам’ятка «Алгоритм дій за сигналом „Повітряна тривога“»',
+  tag:'Цивільний захист · пам’ятка',icon:'bell',grad:'linear-gradient(135deg,#0057B7,#0284C7)',status:'Опубліковано',
+  desc:'Покрокова інструкція для здобувачів освіти та працівників коледжу щодо дій під час оповіщення, правил прямування до укриття та перебування в ньому.',
+  url:'https://anikushinroman-commits.github.io/povitryanatrivoga/',
+  aud:['Здобувачі освіти','Працівники коледжу'],
+  inside:['Дії за сигналом «Повітряна тривога» — очно та дистанційно','Маршрути прямування до укриття, перекличка групи, доповідь черговому','Правила перебування в укритті та поведінка до офіційного відбою','Порядок організованого повернення й огляду приміщень'],
+  goto:'#briefings',gotoLabel:'Чек-листи «Повітряна тривога»'},
+ {id:'ohorona_praci',n:4,title:'Вебресурс «Охорона праці в закладі освіти»',
+  tag:'Охорона праці · вебресурс',icon:'helmet',grad:'linear-gradient(135deg,#EA580C,#F59E0B)',status:'Опубліковано',
+  desc:'Інструктажі з охорони праці, вимоги безпеки під час освітнього процесу, роботи з електроприладами та навчальним обладнанням.',
+  url:'https://yadra2104-oss.github.io/ohorona_praci/',
+  aud:['Працівники коледжу','Здобувачі освіти'],
+  inside:['Види інструктажів: вступний, первинний, повторний, позаплановий, цільовий','Нормативна база з охорони праці та порядок ведення журналів','Вимоги безпеки під час роботи з електроприладами й навчальним обладнанням','Правила безпечної організації освітнього процесу в умовах воєнного стану'],
+  goto:'#briefings',gotoLabel:'Конструктор інструктажів'},
+ {id:'kabinet_CZ',n:5,title:'Віртуальний кабінет «Цивільний захист»',
+  tag:'Цивільний захист · кабінет',icon:'shield',grad:'linear-gradient(135deg,#1E40AF,#0D9488)',status:'Опубліковано',
+  desc:'Навчально-методичні матеріали, нормативна база, пам’ятки безпеки та цифрові інструменти з цивільного захисту.',
+  url:'https://yadra2104-oss.github.io/kabinet_CZ/',
+  aud:['Викладачі БЖД','Здобувачі освіти'],
+  inside:['Навчально-методичні матеріали та плани заходів з цивільного захисту','Нормативна база: Кодекс цивільного захисту, накази, інструкції','Пам’ятки безпеки для стендів, класних годин і тренувань','Цифрові інструменти: схеми евакуації, чек-листи, журнали тренувань'],
+  goto:'#model',gotoLabel:'Триєдина модель безпеки'},
+ {id:'thisPage',n:6,title:'Цифрова сторінка «Безпечний освітній простір»',
+  tag:'Цей проєкт · офлайн',icon:'shieldCheck',grad:'linear-gradient(135deg,#1E40AF,#7C3AED)',status:'ОСКАР–2027',
+  desc:'Автономний HTML-застосунок, який ви зараз переглядаєте: триєдина модель, конструктор інструктажів, 6 кейсів-тренажерів, довідник ВНП і друкована пам’ятка з QR-кодами.',
+  url:'',
+  aud:['Журі конкурсу','Колеги-педагоги'],
+  inside:['Працює офлайн, без зовнішніх бібліотек і сервісів','Тренажер на 180 балів із локальним збереженням результатів','Чек-листи з індикацією прогресу та QR-коди вебресурсів','Версія для друку / збереження у PDF одним натиском'],
+  goto:'#simulator',gotoLabel:'Почати тренажер'}
 ];
 const POLL=[
  {id:'mines',label:'Мінна безпека та ВНП',color:'#0057B7',icon:'alert'},
@@ -1394,32 +1575,47 @@ const POLL=[
  {id:'fire',label:'Електро- та пожежна безпека',color:'#EA580C',icon:'flame'},
  {id:'psy',label:'Психологічна стійкість під час обстрілів',color:'#16A34A',icon:'heart'}
 ];
-const SEED_QA=[
- {id:'s1',seed:true,name:'Ірина, група Ф-22',role:'Здобувач освіти',cat:'Цивільний захист та укриття',text:'Чи можна повертатися в аудиторію одразу після відбою повітряної тривоги?',date:'02.12.2026',
-  answer:'Лише після офіційного сигналу «Відбій повітряної тривоги» з офіційних каналів. Повернення — організовано, з оглядом маршруту та приміщення: скло й уламки не чіпаємо, про знахідки одразу повідомляємо адміністрацію. Самовільне повернення «бо тихо» — заборонене.'},
- {id:'s2',seed:true,name:'Олександр М.',role:'Викладач / колега',cat:'Пожежна й електробезпека',text:'Який вогнегасник обов’язковий для кабінету медичної апаратури та чому не пінний?',date:'07.12.2026',
-  answer:'Вуглекислотний ВВК-5: не проводить струм (допуск до 1000 В), не псує апаратуру й реагенти. Пінні та водяні — струмопровідні, під напругою заборонені. Порошковий ОП тримаємо як резерв. Перевірка та перезарядження — за графіком, журнал біля щита.'}
+const SUGS=[
+ {cat:'Цивільний захист та укриття',text:'Як діяти нашій групі, якщо сигнал «Повітряна тривога» застав нас у дорозі між корпусами?'},
+ {cat:'Пожежна й електробезпека',text:'Який вогнегасник має бути в кабінеті медичної апаратури та чому не можна застосовувати водопінний?'},
+ {cat:'Мінна та радіаційно-хімічна безпека',text:'Що робити, якщо біля корпусу коледжу помітили невідомий предмет, схожий на боєприпас?'}
 ];
-/* ================= СТАН ================= */
-const DEFAULT={brief:{cat:'all',aud:'all'},refFilter:'all',role:'cz',
+const ZERO_VOTES={mines:0,march:0,radchem:0,fire:0,psy:0};
+/* ================= СТАН (старт із нуля) ================= */
+const DEFAULT={brief:{cat:'all',aud:'all'},refFilter:'all',role:'cz',qaFilter:'all',
  chk:{air:{mode:'on',on:[],off:[]},mine:[]},
- sim:{},poll:{votes:{mines:34,march:41,radchem:22,fire:18,psy:15},my:null},qa:clone(SEED_QA),seeded:true};
+ sim:{},poll:{votes:clone(ZERO_VOTES),my:null},qa:[],seeded:true};
 let S=loadState();
-if(!S||!S.seeded){S=clone(DEFAULT)}else{const d=clone(DEFAULT);for(const k in d){if(!(k in S))S[k]=d[k]}for(const k in d.chk){if(!(k in S.chk))S.chk[k]=d.chk[k]}if(!S.poll||!S.poll.votes)S.poll=d.poll;if(!Array.isArray(S.qa))S.qa=d.qa;}
+if(!S||!S.seeded){S=clone(DEFAULT)}else{const d=clone(DEFAULT);for(const k in d){if(!(k in S))S[k]=d[k]}
+ for(const k in d.chk){if(!(k in S.chk))S.chk[k]=d.chk[k]}
+ if(!S.poll||!S.poll.votes)S.poll=d.poll;if(!Array.isArray(S.qa))S.qa=[];}
+if(!S.zeroStart){S.qa=[];S.qaFilter='all';S.poll={votes:clone(ZERO_VOTES),my:null};S.zeroStart=true;}
 const runs={};const doneToast={};
 
 /* ================= ТОСТИ ================= */
 const toastsEl=$('#toasts');
 function toast(msg,opt){opt=opt||{};const t=document.createElement('div');t.className='toast '+(opt.type||'');
- const icn=opt.type==='ok'?'check':opt.type==='err'?'alert':opt.type==='warn'?'info':'info';
+ const icn=opt.type==='ok'?'check':opt.type==='err'?'alert':'info';
  t.innerHTML='<span class="t-ic">'+ic(icn)+'</span><p>'+msg+'</p>'+(opt.action?'<button class="t-act" type="button">'+esc(opt.action.label)+'</button>':'')+'<button class="t-x" type="button" aria-label="Закрити">'+ic('x')+'</button><i class="t-life"></i>';
  const life=opt.timeout||5200;$('.t-life',t).style.animationDuration=life+'ms';
  let killed=false;const kill=()=>{if(killed)return;killed=true;clearTimeout(tm);t.classList.add('out');setTimeout(()=>t.remove(),260)};
- const tm=setTimeout(kill,life);
- $('.t-x',t).addEventListener('click',kill);
- if(opt.action){$('.t-act',t).addEventListener('click',()=>{opt.action.fn();kill()})}
- toastsEl.appendChild(t);while(toastsEl.children.length>4)toastsEl.firstChild.remove();
- return kill;}
+ const tm=setTimeout(kill,life);$('.t-x',t).addEventListener('click',kill);
+ if(opt.action)$('.t-act',t).addEventListener('click',()=>{opt.action.fn();kill()});
+ toastsEl.appendChild(t);while(toastsEl.children.length>4)toastsEl.firstChild.remove();return kill;}
+
+/* ================= ФАЙЛИ / КОПІЮВАННЯ ================= */
+function downloadBlob(blob,name){if(!blob){toast('Не вдалося сформувати файл.',{type:'err'});return}
+ const a=document.createElement('a'),u=URL.createObjectURL(blob);
+ a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(u),2000);}
+function slugOf(url){const m=String(url).replace(/\/+$/,'').split('/');return m[m.length-1]||'resurs';}
+function fallbackCopy(t){try{const ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');
+ ta.style.position='fixed';ta.style.top='-1000px';ta.style.opacity='0';document.body.appendChild(ta);
+ ta.select();ta.setSelectionRange(0,t.length);const r=document.execCommand('copy');ta.remove();return r}catch(e){return false}}
+function copyText(t){const ok=()=>toast('Посилання скопійовано в буфер обміну.',{type:'ok'});
+ const fail=()=>toast('Скопіюйте посилання вручну — воно показане в картці.',{type:'warn'});
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok).catch(()=>fallbackCopy(t)?ok():fail())}
+ else{fallbackCopy(t)?ok():fail()}}
 
 /* ================= МОДАЛЬ ================= */
 const dlg=$('#dlg'),dlgCard=$('#dlgCard');let lastFocus=null;
@@ -1432,17 +1628,19 @@ function closeDlg(){if(dlg.showModal){if(dlg.open)dlg.close()}else{dlg.removeAtt
 function onDlgClosed(){document.documentElement.classList.remove('lock');if(lastFocus&&lastFocus.focus)lastFocus.focus();lastFocus=null;}
 dlg.addEventListener('close',onDlgClosed);
 dlg.addEventListener('click',e=>{if(e.target===dlg)closeDlg()});
-if(!dlg.showModal){document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dlg.hasAttribute('open'))closeDlg()})}
+if(!dlg.showModal)document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dlg.hasAttribute('open'))closeDlg()});
 dlgCard.addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;const a=b.dataset.m;
  if(a==='close')closeDlg();
  else if(a==='print'){closeDlg();setTimeout(()=>window.print(),90)}
  else if(a==='ref-prev'||a==='ref-next'){const cur=REF.findIndex(r=>r.id===b.dataset.cur);const d=a==='ref-next'?1:-1;openRef((cur+d+REF.length)%REF.length,true)}
  else if(a==='res-goto'){const href=b.dataset.href;closeDlg();setTimeout(()=>{const t=$(href);if(t)t.scrollIntoView({behavior:REDUCED?'auto':'smooth'})},80)}
- else if(a==='res-ask'){const title=b.dataset.title;closeDlg();askAbout(title)}
-});
+ else if(a==='copy'){copyText(b.dataset.url)}
+ else if(a==='png'){const url=b.dataset.url,name='QR_'+slugOf(url)+'.png';b.disabled=true;
+  QR.png(url,720,blob=>{b.disabled=false;downloadBlob(blob,name);if(blob)toast('QR-код збережено як PNG (720 px).',{type:'ok'})});}
+ else if(a==='svg'){const url=b.dataset.url;downloadBlob(new Blob([QR.svg(url,720)],{type:'image/svg+xml;charset=utf-8'}),'QR_'+slugOf(url)+'.svg');
+  toast('QR-код збережено як SVG (вектор для друку).',{type:'ok'});}
+ else if(a==='qr-all')openQrAll();});
 function dlgHead(title,iconName){return '<div class="dlg-head">'+ic(iconName||'info','ic-lg')+'<h3 id="dlgTitle">'+title+'</h3><button class="dlg-x" type="button" data-m="close" aria-label="Закрити вікно">'+ic('x')+'</button></div>';}
-
-/* екстрена пам'ятка */
 function openSOS(){openDlg(
  '<div class="sos-hero">'+ic('bell')+'<div><h3 id="dlgTitle">Екстрена пам’ятка</h3><p>Збережіть номери. Дзвоніть з безпечного місця. Не кладіть слухавку першим.</p></div><button class="dlg-x" type="button" data-m="close" aria-label="Закрити" style="margin-left:auto;background:rgba(255,255,255,.2);color:#fff">'+ic('x')+'</button></div>'+
  '<div class="dlg-body"><div class="sos-grid">'+
@@ -1468,14 +1666,16 @@ function renderRolePanel(){const r=ROLES[S.role];
  '<div class="rp-stats">'+r.stats.map(s=>'<span class="chip" style="background:'+r.tint+';color:var(--ink2)">'+ic('spark')+s+'</span>').join('')+'</div>'+
  '<div class="rp-foot"><span><b>'+ic('listChecks')+'Артефакти контуру:</b> '+r.artifacts+'</span><span><b>'+ic('refresh')+'Повоєнний контур:</b> '+r.postwar+'</span></div>';
  rolePanel.classList.remove('anim-in');void rolePanel.offsetWidth;rolePanel.classList.add('anim-in');
- $$('.triad-svg .lobe').forEach(l=>{l.classList.toggle('dim',l.dataset.role!==S.role)});
+ $$('.triad-svg .lobe').forEach(l=>l.classList.toggle('dim',l.dataset.role!==S.role));
  $$('.triad-svg .ring').forEach(c=>{c.setAttribute('stroke-width',c.dataset.ring===S.role?4:2);c.setAttribute('opacity',c.dataset.ring===S.role?1:.45)});}
 function setRole(k){S.role=k;save();renderRoleTabs();renderRolePanel();}
 roleTabs.addEventListener('click',e=>{const b=e.target.closest('[data-role]');if(b)setRole(b.dataset.role)});
-$$('.triad-svg .lobe').forEach(l=>{l.addEventListener('click',()=>setRole(l.dataset.role));l.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();setRole(l.dataset.role)}});l.setAttribute('tabindex','0');l.setAttribute('role','button');});
+$$('.triad-svg .lobe').forEach(l=>{l.addEventListener('click',()=>setRole(l.dataset.role));
+ l.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();setRole(l.dataset.role)}});
+ l.setAttribute('tabindex','0');l.setAttribute('role','button');});
 renderRoleTabs();renderRolePanel();
 
-/* ================= БЛОК 2: ІНСТРУКТАЖІ ================= */
+/* ================= БЛОК 2 ================= */
 const briefChips=$('#briefChips'),briefGrid=$('#briefGrid'),briefCount=$('#briefCount'),audSeg=$('#audSeg');
 function renderBriefChips(){let h='<button type="button" class="f-chip'+(S.brief.cat==='all'?' on':'')+'" data-cat="all">'+ic('filter')+'Усі види</button>';
  h+=BRIEFS.map(b=>'<button type="button" class="f-chip'+(S.brief.cat===b.id?' on':'')+'" data-cat="'+b.id+'"><i style="background:'+b.color+'"></i>'+b.name+'</button>').join('');
@@ -1495,15 +1695,12 @@ briefChips.addEventListener('click',e=>{const b=e.target.closest('[data-cat]');i
 audSeg.addEventListener('click',e=>{const b=e.target.closest('[data-aud]');if(!b)return;S.brief.aud=b.dataset.aud;save();$$('button',audSeg).forEach(x=>x.classList.toggle('on',x===b));renderBriefs();});
 $$('button',audSeg).forEach(x=>x.classList.toggle('on',x.dataset.aud===S.brief.aud));
 renderBriefChips();renderBriefs();
-
-/* ================= ЧЕК-ЛИСТИ ================= */
 function chkArray(key){return key==='mine'?S.chk.mine:(S.chk.air.mode==='on'?S.chk.air.on:S.chk.air.off);}
 function chkSteps(key){return key==='mine'?CHK.mine:(S.chk.air.mode==='on'?CHK.airOn:CHK.airOff);}
 function renderChkPanel(key){const el=key==='mine'?$('#chkMine'):$('#chkAir');const steps=chkSteps(key);const arr=chkArray(key);
- const done=arr.length>=steps.length&&steps.length>0;
- el.classList.toggle('done',done);
+ const done=arr.length>=steps.length&&steps.length>0;el.classList.toggle('done',done);
  let head,tools='';
- if(key==='mine'){head='<div class="chk-head"><span class="chk-ic">'+ic('alert','ic-lg')+'</span><h4>Алгоритм дій при виявленні підозрілого або вибухонебезпечного предмета</h4></div>';}
+ if(key==='mine')head='<div class="chk-head"><span class="chk-ic">'+ic('alert','ic-lg')+'</span><h4>Алгоритм дій при виявленні підозрілого або вибухонебезпечного предмета</h4></div>';
  else{head='<div class="chk-head"><span class="chk-ic">'+ic('bell','ic-lg')+'</span><h4>Алгоритм дій під час сигналу «Повітряна тривога» на занятті</h4></div>';
   tools='<div class="seg" role="group" aria-label="Форма занять"><button type="button" data-mode="on" class="'+(S.chk.air.mode==='on'?'on':'')+'">'+ic('building')+'Очно</button><button type="button" data-mode="off" class="'+(S.chk.air.mode==='off'?'on':'')+'">'+ic('laptop')+'Дистанційно</button></div>';}
  el.innerHTML=head+'<div class="chk-tools">'+tools+
@@ -1517,28 +1714,26 @@ function renderChkPanel(key){const el=key==='mine'?$('#chkMine'):$('#chkAir');co
  if(!done)doneToast[key]=false;}
 function bindChk(el,key){el.addEventListener('change',e=>{const inp=e.target.closest('input[data-i]');if(!inp)return;
  const i=+inp.dataset.i,arr=chkArray(key),p=arr.indexOf(i);
- if(inp.checked&&p<0)arr.push(i);if(!inp.checked&&p>-1)arr.splice(p,1);
- save();renderChkPanel(key);});
+ if(inp.checked&&p<0)arr.push(i);if(!inp.checked&&p>-1)arr.splice(p,1);save();renderChkPanel(key);});
  el.addEventListener('click',e=>{const m=e.target.closest('[data-mode]');if(m){S.chk.air.mode=m.dataset.mode;save();renderChkPanel('air');return}
   const r=e.target.closest('[data-reset]');if(r){const k=r.dataset.reset;if(k==='mine')S.chk.mine=[];else{if(S.chk.air.mode==='on')S.chk.air.on=[];else S.chk.air.off=[]}save();doneToast[k]=false;renderChkPanel(k);toast('Чек-лист скинуто — можна пройти тренування ще раз.',{type:'warn'});}});}
 renderChkPanel('air');renderChkPanel('mine');bindChk($('#chkAir'),'air');bindChk($('#chkMine'),'mine');
 
-/* ================= БЛОК 3: ТРЕНАЖЕР ================= */
+/* ================= БЛОК 3 ================= */
 const simGrid=$('#simGrid'),runner=$('#runner'),runnerCard=$('#runnerCard');
 const LETTERS=['А','Б','В','Г'];
-function bestOf(id){return S.sim[id]?S.sim[id].best:0}
-function attemptsOf(id){return S.sim[id]?S.sim[id].attempts:0}
+const bestOf=id=>S.sim[id]?S.sim[id].best:0;
+const attemptsOf=id=>S.sim[id]?S.sim[id].attempts:0;
 function renderSimHeader(){let done=0,sum=0;
- const segs=CASES.map(c=>{const b=bestOf(c.id);sum+=b;if(attemptsOf(c.id)>0)done++;
+ $('#ssSegs').innerHTML=CASES.map(c=>{const b=bestOf(c.id);sum+=b;if(attemptsOf(c.id)>0)done++;
   return '<span class="ss-seg'+(b>=30?' full':'')+'"><i style="width:'+Math.round(b/30*100)+'%"></i></span>'}).join('');
- $('#ssSegs').innerHTML=segs;tween($('#ssDone'),done,'/6');tween($('#ssScore'),sum,'/180');}
+ tween($('#ssDone'),done,'/6');tween($('#ssScore'),sum,'/180');}
 function starsHTML(score){let h='<span class="case-stars" aria-label="'+score+' із 30 балів">';for(let i=0;i<3;i++)h+='<svg class="ic'+(score>=(i+1)*10?' lit':'')+'"><use href="#i-star"/></svg>';return h+'</span>';}
 function renderSimGrid(){simGrid.innerHTML=CASES.map((c,i)=>{const b=bestOf(c.id),a=attemptsOf(c.id),run=runs[c.id]&&runs[c.id].step<c.steps.length&&!runs[c.id].finished;
  const status=a===0?'<span class="chip" style="background:var(--surface2);color:var(--muted)">Не пройдено</span>':b>=30?'<span class="chip" style="background:var(--green-tint);color:var(--green-deep)">'+ic('check')+'Пройдено ідеально</span>':'<span class="chip" style="background:var(--gold-tint);color:#8A5A00">'+ic('refresh')+'Пройдено</span>';
  return '<article class="card case-card anim-in" style="border-top-color:'+c.color+';--d:'+(i*50)+'ms">'+
  '<div class="case-top"><span class="case-ic" style="background:'+c.tint+';color:'+c.color+'">'+ic(c.icon)+'</span><span class="tag" style="background:'+c.tint+';color:'+c.color+'">'+c.tag+'</span><span class="case-num num">'+c.n+'</span></div>'+
- '<h3>'+c.title+'</h3><p>'+c.desc+'</p>'+
- '<div class="case-meta">'+status+starsHTML(b)+'<span class="case-best num">'+(a>0?'Рекорд: '+b+'/30':'3 кроки · до 30 балів')+'</span></div>'+
+ '<h3>'+c.title+'</h3><p>'+c.desc+'</p><div class="case-meta">'+status+starsHTML(b)+'<span class="case-best num">'+(a>0?'Рекорд: '+b+'/30':'3 кроки · до 30 балів')+'</span></div>'+
  '<div class="case-foot"><button class="btn '+(run?'btn-gold':'btn-primary')+' btn-sm" type="button" data-open="'+c.id+'">'+ic(run?'arrowR':'spark')+(run?'Продовжити крок '+(runs[c.id].step+1):(a>0?'Пройти ще раз':'Почати кейс'))+'</button></div></article>'}).join('');
  renderSimHeader();}
 function openCase(id){const c=CASES.find(x=>x.id===id);if(!c)return;
@@ -1547,16 +1742,13 @@ function openCase(id){const c=CASES.find(x=>x.id===id);if(!c)return;
  runner.classList.add('on');renderRunner(c);runner.scrollIntoView({behavior:REDUCED?'auto':'smooth',block:'start'});}
 function exitRunner(){runner.classList.remove('on');simGrid.style.display='';$('#simStatus').style.display='';$('.sim-note').style.display='';renderSimGrid();}
 function runTopHTML(c,r){const dots=c.steps.map((s,i)=>'<i class="'+(i<r.step?'done':i===r.step?'cur':'')+'"></i>').join('');
- return '<div class="run-top"><button class="run-back" type="button" data-sim="back">'+ic('chevL')+'Усі кейси</button><span class="tag" style="background:'+c.tint+';color:'+c.color+'">'+c.tag+' · кейс '+c.n+'</span><span class="chip" style="background:var(--bg2);color:var(--ink2)">'+ic('star')+'<b class="num">'+r.score+'</b>&nbsp;балів</span><span class="run-steps-dots" aria-label="Крок '+(Math.min(r.step+1,c.steps.length))+' із '+c.steps.length+'">'+dots+'</span></div>';}
-function renderRunner(c){const r=runs[c.id];
- if(r.finished){renderSummary(c);return}
- const st=c.steps[r.step];
- let h=runTopHTML(c,r)+'<h3>'+c.title+'</h3>';
- if(r.step===0){h+='<div class="incident"><div class="inc-meta"><span class="chip">'+ic('pin')+c.place+'</span><span class="chip">'+ic('clock')+c.time+'</span><span class="chip">'+ic('user')+'Ви — викладач / староста групи</span></div><p>'+c.desc+' Рішення ухвалюються крок за кроком — як у реальному інциденті.</p></div>';}
- h+='<p class="run-q"><i>'+(r.step+1)+'</i><span>'+st.q+'</span></p>';
- h+='<div class="opts'+(r.answered?' answered':'')+'" role="group" aria-label="Варіанти дій">';
+ return '<div class="run-top"><button class="run-back" type="button" data-sim="back">'+ic('chevL')+'Усі кейси</button><span class="tag" style="background:'+c.tint+';color:'+c.color+'">'+c.tag+' · кейс '+c.n+'</span><span class="chip" style="background:var(--bg2);color:var(--ink2)">'+ic('star')+'<b class="num">'+r.score+'</b>&nbsp;балів</span><span class="run-steps-dots">'+dots+'</span></div>';}
+function renderRunner(c){const r=runs[c.id];if(r.finished){renderSummary(c);return}
+ const st=c.steps[r.step];let h=runTopHTML(c,r)+'<h3>'+c.title+'</h3>';
+ if(r.step===0)h+='<div class="incident"><div class="inc-meta"><span class="chip">'+ic('pin')+c.place+'</span><span class="chip">'+ic('clock')+c.time+'</span><span class="chip">'+ic('user')+'Ви — викладач / староста групи</span></div><p>'+c.desc+' Рішення ухвалюються крок за кроком — як у реальному інциденті.</p></div>';
+ h+='<p class="run-q"><i>'+(r.step+1)+'</i><span>'+st.q+'</span></p><div class="opts'+(r.answered?' answered':'')+'" role="group" aria-label="Варіанти дій">';
  st.opts.forEach((o,i)=>{let cls='opt',mark='';
-  if(r.answered){if(i===st.ok){cls+=' correct';mark=ic('check')}else if(i===r.picked){cls+=' wrong';mark=ic('x')}else{cls+=' dim';mark=''}}
+  if(r.answered){if(i===st.ok){cls+=' correct';mark=ic('check')}else if(i===r.picked){cls+=' wrong';mark=ic('x')}else cls+=' dim'}
   h+='<button type="button" class="'+cls+'" data-opt="'+i+'"'+(r.answered?' disabled':'')+'><span class="opt-letter">'+LETTERS[i]+'</span><span class="opt-body"><span class="opt-text">'+o.t+'</span><span class="opt-why">'+o.w+'</span></span><span class="opt-mark">'+mark+'</span></button>';});
  h+='</div>';
  if(r.answered){const good=r.picked===st.ok;
@@ -1567,13 +1759,10 @@ function answer(c,i){const r=runs[c.id];if(r.answered)return;const st=c.steps[r.
  r.answered=true;r.picked=i;const good=i===st.ok;if(good)r.score+=10;
  r.answers.push({step:r.step,picked:i,good:good});renderRunner(c);
  const v=$('.verdict',runnerCard);if(v&&!REDUCED)v.scrollIntoView({behavior:'smooth',block:'nearest'});}
-function nextStep(c){const r=runs[c.id];if(r.step<c.steps.length-1){r.step++;r.answered=false;r.picked=null;renderRunner(c);runnerCard.scrollIntoView({behavior:REDUCED?'auto':'smooth',block:'start'});}
- else finishCase(c);}
+function nextStep(c){const r=runs[c.id];if(r.step<c.steps.length-1){r.step++;r.answered=false;r.picked=null;renderRunner(c);runnerCard.scrollIntoView({behavior:REDUCED?'auto':'smooth',block:'start'});}else finishCase(c);}
 function rateOf(s){return s>=30?{t:'Бездоганно! Рівень експерта',c:'#16A34A',d:'Усі три рішення правильні — саме так діє підготовлений фахівець.'}:s>=20?{t:'Добре! Є що відшліфувати',c:'#F59E0B',d:'Одне рішення помилкове — перечитайте розбір цього кроку.'}:s>=10?{t:'Базовий рівень',c:'#EA580C',d:'Половина рішень хибні. Опрацюйте розбори та пройдіть кейс ще раз.'}:{t:'Потрібно повторити теорію',c:'#DC2626',d:'Жодного правильного рішення. Поверніться до блоків «Інструктажі» та «Довідник» — і спробуйте знову.'};}
-function finishCase(c){const r=runs[c.id];r.finished=true;
- const prev=bestOf(c.id);const rec=S.sim[c.id]||{best:0,attempts:0};
- const newRec=r.score>prev&&rec.attempts>0;
- rec.attempts++;rec.best=Math.max(rec.best,r.score);S.sim[c.id]=rec;save();
+function finishCase(c){const r=runs[c.id];r.finished=true;const prev=bestOf(c.id);const rec=S.sim[c.id]||{best:0,attempts:0};
+ const newRec=r.score>prev&&rec.attempts>0;rec.attempts++;rec.best=Math.max(rec.best,r.score);S.sim[c.id]=rec;save();
  renderSummary(c,newRec);renderSimHeader();}
 function renderSummary(c,newRec){const r=runs[c.id];const rate=rateOf(r.score);const C=2*Math.PI*52;
  let h=runTopHTML(c,{step:c.steps.length,score:r.score})+'<div class="summary">'+
@@ -1585,30 +1774,26 @@ function renderSummary(c,newRec){const r=runs[c.id];const rate=rateOf(r.score);c
  runnerCard.innerHTML=h;
  const ring=$('.ring-val',runnerCard);requestAnimationFrame(()=>requestAnimationFrame(()=>{ring.style.strokeDashoffset=ring.dataset.off}));
  if(CASES.every(x=>attemptsOf(x.id)>0)&&!doneToast.allSim){doneToast.allSim=true;toast('Усі 6 кейсів опрацьовано! Сумарний рекорд: '+CASES.reduce((s,x)=>s+bestOf(x.id),0)+'/180.',{type:'ok',timeout:7000});}}
-simGrid.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)openCase(b.dataset.open)});
-runnerCard.addEventListener('click',e=>{
- const opt=e.target.closest('[data-opt]');if(opt&&!runs[activeCaseId()].answered){answer(CASES.find(c=>c.id===activeCaseId()),+opt.dataset.opt);return}
- const b=e.target.closest('[data-sim]');if(!b)return;const c=CASES.find(x=>x.id===activeCaseId());
- if(b.dataset.sim==='back')exitRunner();
- else if(b.dataset.sim==='next')nextStep(c);
- else if(b.dataset.sim==='retry'){runs[c.id]=null;openCase(c.id)}});
 function activeCaseId(){const t=$('.run-top .tag',runnerCard);if(!t)return null;const m=t.textContent.match(/кейс (\d)/);if(!m)return null;const c=CASES.find(x=>x.n===+m[1]);return c?c.id:null;}
-$('#simResetAll').addEventListener('click',()=>{
- const snap=clone(S.sim),snapRuns=clone(runs);
+simGrid.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)openCase(b.dataset.open)});
+runnerCard.addEventListener('click',e=>{const id=activeCaseId();if(!id)return;const c=CASES.find(x=>x.id===id);
+ const opt=e.target.closest('[data-opt]');if(opt&&!runs[id].answered){answer(c,+opt.dataset.opt);return}
+ const b=e.target.closest('[data-sim]');if(!b)return;
+ if(b.dataset.sim==='back')exitRunner();else if(b.dataset.sim==='next')nextStep(c);
+ else if(b.dataset.sim==='retry'){runs[id]=null;openCase(id)}});
+$('#simResetAll').addEventListener('click',()=>{const snap=clone(S.sim),snapRuns=clone(runs);
  S.sim={};Object.keys(runs).forEach(k=>delete runs[k]);save();exitRunner();
  toast('Усі результати тренажера скинуто.',{type:'warn',action:{label:'Відновити',fn:()=>{S.sim=snap;Object.keys(snapRuns).forEach(k=>runs[k]=snapRuns[k]);save();renderSimGrid();toast('Результати відновлено.',{type:'ok'})}}});});
 renderSimGrid();
 
-/* ================= БЛОК 4: ДОВІДНИК ================= */
+/* ================= БЛОК 4 ================= */
 const refGrid=$('#refGrid'),refCount=$('#refCount'),refSeg=$('#refSeg'),refEmpty=$('#refEmpty');
 function renderRef(){const list=REF.filter(r=>S.refFilter==='all'||r.kind===S.refFilter);
- refCount.textContent='Карток: '+list.length+' із '+REF.length;
- refEmpty.style.display=list.length?'none':'block';
+ refCount.textContent='Карток: '+list.length+' із '+REF.length;refEmpty.style.display=list.length?'none':'block';
  refGrid.innerHTML=list.map((r,i)=>'<button type="button" class="card ref-card anim-in" style="--d:'+(i*45)+'ms" data-refcard="'+r.id+'" aria-haspopup="dialog">'+
  '<span class="ref-ic" style="background:'+r.tile+'">'+REF_ART[r.id]+'</span>'+
  '<span class="tag" style="background:'+(r.kind==='vnp'?'var(--red-tint)':'var(--info-tint)')+';color:'+(r.kind==='vnp'?'var(--red-deep)':'var(--info)')+'">'+(r.kind==='vnp'?'ВНП':'Знак небезпеки')+'</span>'+
- '<h3>'+r.name+'</h3><span style="font-size:11.5px;color:var(--muted)">'+r.short+'</span>'+
- '<span class="ref-hint">'+ic('eye')+'Натисніть — пам’ятка</span></button>').join('');}
+ '<h3>'+r.name+'</h3><span style="font-size:11.5px;color:var(--muted)">'+r.short+'</span><span class="ref-hint">'+ic('eye')+'Натисніть — пам’ятка</span></button>').join('');}
 function openRef(idx,keepOpen){const r=REF[idx];
  const html=dlgHead('Пам’ятка довідника','bookOpen')+'<div class="dlg-body">'+
  '<div class="ref-dlg-top"><span class="ref-dlg-ic" style="background:'+r.tile+'">'+REF_ART[r.id]+'</span><div><span class="tag" style="background:'+(r.kind==='vnp'?'var(--red-tint)':'var(--info-tint)')+';color:'+(r.kind==='vnp'?'var(--red-deep)':'var(--info)')+'">'+(r.kind==='vnp'?'Вибухонебезпечний предмет':'Знак небезпеки')+'</span><h4>'+r.name+'</h4><p style="font-size:12.5px;color:var(--muted)">'+r.short+'</p></div></div>'+
@@ -1618,61 +1803,144 @@ function openRef(idx,keepOpen){const r=REF[idx];
  '<p style="margin-top:12px;font-size:12px;color:var(--muted);display:flex;gap:8px">'+ic('info')+'Радіуси наведено орієнтовно для навчання. Реальна небезпека може бути більшою. Побачили предмет — відійдіть і телефонуйте <b>&nbsp;101&nbsp;</b> або <b>&nbsp;102</b>.</p>'+
  '<div class="ref-nav"><button class="btn btn-ghost btn-sm" type="button" data-m="ref-prev" data-cur="'+r.id+'">'+ic('chevL')+'Попередня</button><span class="num">'+(idx+1)+' / '+REF.length+'</span><button class="btn btn-ghost btn-sm" type="button" data-m="ref-next" data-cur="'+r.id+'">Наступна'+ic('chevR')+'</button></div></div>';
  if(keepOpen){dlgCard.innerHTML=html;const f=$('.dlg-x',dlgCard);if(f)f.focus()}else openDlg(html);}
-refGrid.addEventListener('click',e=>{const b=e.target.closest('[data-refcard]');if(!b)return;const idx=REF.findIndex(r=>r.id===b.dataset.refcard);openRef(idx);});
+refGrid.addEventListener('click',e=>{const b=e.target.closest('[data-refcard]');if(!b)return;openRef(REF.findIndex(r=>r.id===b.dataset.refcard));});
 refSeg.addEventListener('click',e=>{const b=e.target.closest('[data-ref]');if(!b)return;S.refFilter=b.dataset.ref;save();$$('button',refSeg).forEach(x=>x.classList.toggle('on',x===b));renderRef();});
 $$('button',refSeg).forEach(x=>x.classList.toggle('on',x.dataset.ref===S.refFilter));
 renderRef();
 
-/* ================= БЛОК 5: РЕСУРСИ ================= */
+/* ================= БЛОК 5: РЕСУРСИ + QR ================= */
 const resGrid=$('#resGrid');
-function renderRes(){resGrid.innerHTML=RES.map((r,i)=>'<button type="button" class="card res-card anim-in" style="--d:'+(i*55)+'ms" data-res="'+r.id+'" aria-haspopup="dialog">'+
- '<span class="res-cover" style="background:'+r.grad+'"><span class="tag" style="color:var(--blue-deep)">'+r.tag+'</span>'+ic(r.icon)+'</span>'+
- '<span class="res-body"><h3>'+r.title+'</h3><p>'+r.desc+'</p><span class="res-foot">'+ic('arrowR')+'Огляд ресурсу<span class="res-status">'+r.status+'</span></span></span></button>').join('');}
-function openRes(id){const r=RES.find(x=>x.id===id);
- openDlg('<div class="res-dlg-cover" style="background:'+r.grad+'">'+ic(r.icon)+'<button class="dlg-x" type="button" data-m="close" aria-label="Закрити" style="position:absolute;top:12px;right:12px;background:rgba(255,255,255,.9)">'+ic('x')+'</button></div>'+
- '<div class="dlg-body"><h3 id="dlgTitle" style="font-size:19px;margin-bottom:10px">'+r.title+'</h3>'+
- '<div class="res-dlg-chips"><span class="chip">'+ic('spark')+r.tag+'</span>'+r.aud.map(a=>'<span class="chip">'+ic('user')+a+'</span>').join('')+'<span class="chip" style="background:var(--green-tint);color:var(--green-deep);border-color:#BBF7D0">'+ic('check')+r.status+'</span></div>'+
- '<p class="res-dlg-desc">'+r.desc+'</p>'+
- '<div class="res-inside"><h5>Що всередині</h5><ul>'+r.inside.map(x=>'<li>'+ic('check')+'<span>'+x+'</span></li>').join('')+'</ul></div>'+
- '<div class="res-dlg-actions"><button class="btn btn-primary" type="button" data-m="res-goto" data-href="'+r.goto+'">'+ic('arrowR')+r.gotoLabel+'</button><button class="btn btn-ghost" type="button" data-m="res-ask" data-title="'+esc(r.title)+'">'+ic('chat')+'Запитати про доступ</button></div>'+
- '<p class="res-dlg-note">'+ic('info')+'Автономний режим сторінки: розробки відкриваються як оглядові картки; повні версії та доступ надаються автором для закладів освіти.</p></div>');}
+const EXT=RES.filter(r=>r.url);
+function renderRes(){resGrid.innerHTML=RES.map((r,i)=>{
+ const badge=r.url?'<span class="res-num num" aria-hidden="true">'+r.n+'</span>':'<span class="res-num" aria-hidden="true">'+ic('shieldCheck')+'</span>';
+ const link=r.url?'<div class="res-url">'+ic('link')+'<span>'+esc(r.url)+'</span></div>'
+  :'<div class="res-internal">'+ic('laptop')+'<span>Ви вже на цій сторінці — вона працює офлайн як один HTML-файл.</span></div>';
+ const actions=r.url
+  ? '<div class="res-actions"><button type="button" class="qr-thumb" data-res="'+r.id+'" aria-label="Збільшити QR-код ресурсу '+esc(r.title)+'">'+QR.svg(r.url)+'</button>'+
+    '<span class="res-btns"><a class="btn btn-primary btn-sm" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">'+ic('external')+'Відкрити ресурс</a>'+
+    '<button class="btn btn-ghost btn-sm" type="button" data-res="'+r.id+'">'+ic('qr')+'QR та опис</button></span></div>'
+  : '<div class="res-actions"><span class="res-btns"><button class="btn btn-primary btn-sm" type="button" data-res="'+r.id+'">'+ic('bookOpen')+'Про цей проєкт</button>'+
+    '<button class="btn btn-gold btn-sm" type="button" data-print>'+ic('print')+'Версія для друку</button></span></div>';
+ return '<article class="card res-card anim-in" style="--d:'+(i*55)+'ms">'+
+  '<div class="res-cover" style="background:'+r.grad+'"><span class="tag" style="color:var(--blue-deep)">'+r.tag+'</span>'+badge+ic(r.icon)+'</div>'+
+  '<div class="res-body"><h3>'+r.title+'</h3><p>'+r.desc+'</p>'+link+actions+'<span class="res-status">'+r.status+'</span></div></article>'}).join('');}
+function openRes(id){const r=RES.find(x=>x.id===id);if(!r)return;
+ const chips='<div class="res-dlg-chips"><span class="chip">'+ic('spark')+r.tag+'</span>'+
+  r.aud.map(a=>'<span class="chip">'+ic('user')+a+'</span>').join('')+
+  '<span class="chip" style="background:var(--green-tint);color:var(--green-deep);border-color:#BBF7D0">'+ic('check')+r.status+'</span></div>';
+ const inside='<div class="res-inside"><h5>Що всередині</h5><ul>'+r.inside.map(x=>'<li>'+ic('check')+'<span>'+x+'</span></li>').join('')+'</ul></div>';
+ let body;
+ if(r.url){
+  body='<div class="qr-flex"><div><div class="qr-big">'+QR.svg(r.url)+'</div><p class="qr-cap">Скануйте смартфоном — перехід на ресурс</p></div>'+
+   '<div class="qr-side"><div class="url-box">'+ic('link')+'<span>'+esc(r.url)+'</span></div>'+
+   '<a class="btn btn-primary" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">'+ic('external')+'Відкрити ресурс</a>'+
+   '<button class="btn btn-ghost" type="button" data-m="copy" data-url="'+esc(r.url)+'">'+ic('copy')+'Копіювати посилання</button>'+
+   '<button class="btn btn-ghost" type="button" data-m="png" data-url="'+esc(r.url)+'">'+ic('download')+'Завантажити QR (PNG)</button>'+
+   '<button class="btn btn-ghost" type="button" data-m="svg" data-url="'+esc(r.url)+'">'+ic('download')+'Завантажити QR (SVG)</button>'+
+   '<button class="btn btn-gold" type="button" data-m="res-goto" data-href="'+r.goto+'">'+ic('arrowR')+r.gotoLabel+'</button></div></div>'+
+   '<p class="local-note">'+ic('info')+'QR-код згенеровано локально засобами самої сторінки (рівень корекції M) — працює офлайн і придатний для друку в конкурсній роботі.</p>';
+ }else{
+  body=inside+'<div class="res-dlg-actions"><button class="btn btn-primary" type="button" data-m="res-goto" data-href="'+r.goto+'">'+ic('arrowR')+r.gotoLabel+'</button>'+
+   '<button class="btn btn-gold" type="button" data-m="print">'+ic('print')+'Версія для друку / PDF</button>'+
+   '<button class="btn btn-ghost" type="button" data-m="qr-all">'+ic('qr')+'QR-коди всіх вебресурсів</button></div>';
+ }
+ openDlg('<div class="res-dlg-cover" style="background:'+r.grad+'">'+ic(r.icon)+
+  '<button class="dlg-x" type="button" data-m="close" aria-label="Закрити" style="position:absolute;top:12px;right:12px;background:rgba(255,255,255,.92)">'+ic('x')+'</button></div>'+
+  '<div class="dlg-body"><h3 id="dlgTitle" style="font-size:18px;margin-bottom:10px;line-height:1.3">'+r.title+'</h3>'+chips+
+  '<p class="res-dlg-desc">'+r.desc+'</p>'+(r.url?inside:'')+body+'</div>',!!r.url);}
+function openQrAll(){
+ const items=EXT.map(r=>'<div class="qr-all-item"><span class="n">№ '+r.n+'</span><div class="qa-qr">'+QR.svg(r.url)+'</div>'+
+  '<b>'+r.title+'</b><span>'+esc(r.url)+'</span>'+
+  '<a class="btn btn-ghost btn-sm" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">'+ic('external')+'Відкрити</a></div>').join('');
+ openDlg(dlgHead('QR-коди авторських вебресурсів','qr')+
+  '<div class="dlg-body"><p style="font-size:13.5px;color:var(--ink2);margin-bottom:16px">Наведіть камеру смартфона на QR-код — ресурс відкриється без введення адреси. Кнопка друку формує таблицю «Назва · Опис · URL · QR» для конкурсної роботи.</p>'+
+  '<div class="qr-all-grid">'+items+'</div>'+
+  '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px"><button class="btn btn-gold" type="button" data-m="print">'+ic('print')+'Друкувати перелік з QR</button>'+
+  '<button class="btn btn-ghost" type="button" data-m="close">Закрити</button></div></div>',true);}
 resGrid.addEventListener('click',e=>{const b=e.target.closest('[data-res]');if(b)openRes(b.dataset.res)});
-function askAbout(title){const eco=$('#ecosystem');eco.scrollIntoView({behavior:REDUCED?'auto':'smooth'});
- setTimeout(()=>{const form=$('#qaForm');$('#qaCat').value='Цифрові ресурси автора';
- $('#qaText').value='Прошу надати доступ до ресурсу «'+title+'» для нашої групи / кафедри та коротку інструкцію з використання.';
- form.classList.add('flash');setTimeout(()=>form.classList.remove('flash'),1600);$('#qaText').focus();
- toast('Питання підготовлено — доповніть і надішліть.',{type:'ok'});},REDUCED?0:450);}
+$('#qrAllBtn').addEventListener('click',openQrAll);
+$('#qrAllBtn2').addEventListener('click',openQrAll);
 renderRes();
 
-/* ================= Q&A ================= */
-const qaForm=$('#qaForm'),qaList=$('#qaList'),qaCount=$('#qaCount'),qaErr=$('#qaErr');
-function renderQA(){qaCount.textContent=S.qa.length;
- qaList.innerHTML=S.qa.length?S.qa.map(q=>'<article class="qa-item"><div class="qa-item-top">'+ic('user')+'<b>'+esc(q.name||'Гість сторінки')+'</b><span class="qa-role">'+esc(q.role)+'</span><span class="qa-cat">'+esc(q.cat)+'</span><span class="qa-date num">'+esc(q.date)+'</span>'+(!q.seed?'<button class="qa-del" type="button" data-qdel="'+q.id+'" aria-label="Видалити моє питання">'+ic('trash')+'</button>':'')+'</div>'+
- '<p class="qa-q">'+esc(q.text)+'</p>'+
- (q.answer?'<div class="qa-a"><b>'+ic('shieldCheck')+'Відповідає Р. С. Анікушин</b>'+esc(q.answer)+'</div>':'<span class="qa-pending">'+ic('clock')+'Очікує відповіді автора</span>')+
- '</article>').join(''):'<p style="color:var(--muted);font-size:13px;padding:10px">Питань поки немає — станьте першим!</p>';}
+/* ================= Q&A (порожня стрічка + групи) ================= */
+const qaForm=$('#qaForm'),qaList=$('#qaList'),qaCount=$('#qaCount'),qaErr=$('#qaErr'),qaErrText=$('#qaErrText'),
+ qaFilters=$('#qaFilters'),qaClear=$('#qaClear'),qaGroup=$('#qaGroup'),qaRole=$('#qaRole');
+$('#groupList').innerHTML=GROUPS.map(g=>'<option value="'+g+'"></option>').join('');
+const LAT={'M':'М','m':'м','F':'Ф','f':'ф','L':'Л','l':'л','A':'А','a':'а','B':'б','b':'б'};
+function normGroup(v){
+ let s=String(v||'').trim().replace(/^група\s*/i,'').replace(/\s+/g,'');
+ if(!s)return '';
+ s=s.replace(/[A-Za-z]/g,ch=>LAT[ch]||ch);
+ const m=s.match(/^([1-4])([А-Яа-яІіЇїЄєҐґ]+)$/);
+ if(m)return m[1]+m[2].charAt(0).toUpperCase()+m[2].slice(1).toLowerCase();
+ return s.slice(0,10);}
+function groupMap(){const map={};S.qa.forEach(q=>{const g=q.group||'';map[g]=(map[g]||0)+1});return map}
+function renderQA(){
+ const map=groupMap();
+ const keys=Object.keys(map).sort((a,b)=>{if(a==='')return 1;if(b==='')return -1;return a.localeCompare(b,'uk',{numeric:true})});
+ const curKey=S.qaFilter==='none'?'':S.qaFilter;
+ if(S.qaFilter!=='all'&&!Object.prototype.hasOwnProperty.call(map,curKey))S.qaFilter='all';
+ let chips='<button type="button" class="f-chip'+(S.qaFilter==='all'?' on':'')+'" data-qf="all">Усі групи <b class="num">'+S.qa.length+'</b></button>';
+ keys.forEach(g=>{const val=g===''?'none':g;
+  chips+='<button type="button" class="f-chip'+(S.qaFilter===val?' on':'')+'" data-qf="'+esc(val)+'">'+(g===''?'Без групи':esc(g))+' <b class="num">'+map[g]+'</b></button>'});
+ qaFilters.innerHTML=chips;qaFilters.style.display=S.qa.length?'flex':'none';
+ const list=S.qa.filter(q=>S.qaFilter==='all'?true:(S.qaFilter==='none'?!q.group:q.group===S.qaFilter));
+ qaCount.textContent=S.qa.length?(list.length===S.qa.length?String(S.qa.length):list.length+' / '+S.qa.length):'0';
+ qaClear.disabled=!S.qa.length;
+ if(list.length){
+  qaList.innerHTML=list.map(q=>'<article class="qa-item"><div class="qa-item-top">'+ic('user')+'<b>'+esc(q.name||'Гість сторінки')+'</b>'+
+   (q.group?'<span class="qa-grp">'+ic('users')+esc(q.group)+'</span>':'')+
+   '<span class="qa-role">'+esc(q.role)+'</span><span class="qa-cat">'+esc(q.cat)+'</span><span class="qa-date num">'+esc(q.date)+'</span>'+
+   '<button class="qa-del" type="button" data-qdel="'+q.id+'" aria-label="Видалити моє питання">'+ic('trash')+'</button></div>'+
+   '<p class="qa-q">'+esc(q.text)+'</p>'+
+   (q.answer?'<div class="qa-a"><b>'+ic('shieldCheck')+'Відповідає Р. С. Анікушин</b>'+esc(q.answer)+'</div>':'<span class="qa-pending">'+ic('clock')+'Очікує відповіді автора</span>')+'</article>').join('');
+ }else if(S.qa.length){
+  qaList.innerHTML='<div class="qa-empty"><span class="qe-ic">'+ic('filter')+'</span><b>За цим фільтром питань немає</b><p>Оберіть «Усі групи», щоб побачити решту записів стрічки.</p></div>';
+ }else{
+  qaList.innerHTML='<div class="qa-empty"><span class="qe-ic">'+ic('chat')+'</span><b>Питань ще немає</b><p>Стрічка порожня — жодних заздалегідь доданих записів. Вкажіть групу (напр. 2М, 2Ла, 2Фб), тему і сформулюйте перше питання.</p></div>';
+ }}
+qaFilters.addEventListener('click',e=>{const b=e.target.closest('[data-qf]');if(!b)return;S.qaFilter=b.dataset.qf;save();renderQA()});
 qaForm.addEventListener('submit',e=>{e.preventDefault();
- const text=$('#qaText').value.trim();
- if(text.length<10){qaErr.classList.add('show');$('#qaText').focus();return}
+ const text=$('#qaText').value.trim(),role=qaRole.value,group=normGroup(qaGroup.value);
+ $('#qaText').classList.remove('bad');qaGroup.classList.remove('bad');
+ if(text.length<10){qaErrText.textContent='Питання має містити щонайменше 10 символів.';qaErr.classList.add('show');$('#qaText').classList.add('bad');$('#qaText').focus();return}
+ if(role==='Здобувач освіти'&&!group){qaErrText.textContent='Вкажіть групу здобувача освіти — напр. 1М, 2Ла, 2Фб.';qaErr.classList.add('show');qaGroup.classList.add('bad');qaGroup.focus();return}
  qaErr.classList.remove('show');
- const q={id:'u'+Date.now(),seed:false,name:$('#qaName').value.trim(),role:$('#qaRole').value,cat:$('#qaCat').value,text:text,date:new Date().toLocaleDateString('uk-UA'),answer:null};
- S.qa.unshift(q);save();renderQA();$('#qaText').value='';
- toast('Питання додано до локальної стрічки. Автор відповість під час консультації.',{type:'ok'});});
-$('#qaText').addEventListener('input',()=>qaErr.classList.remove('show'));
+ S.qa.unshift({id:'u'+Date.now(),name:$('#qaName').value.trim(),group:group,role:role,cat:$('#qaCat').value,text:text,date:new Date().toLocaleDateString('uk-UA'),answer:null});
+ S.qaFilter='all';save();renderQA();$('#qaText').value='';
+ toast('Питання додано до локальної стрічки'+(group?' (група '+group+')':'')+'. Автор відповість під час консультації.',{type:'ok'});});
+$('#qaText').addEventListener('input',()=>{qaErr.classList.remove('show');$('#qaText').classList.remove('bad')});
+qaGroup.addEventListener('input',()=>{qaErr.classList.remove('show');qaGroup.classList.remove('bad')});
+qaGroup.addEventListener('blur',()=>{const v=normGroup(qaGroup.value);if(v)qaGroup.value=v});
+qaRole.addEventListener('change',()=>{
+ const student=qaRole.value==='Здобувач освіти';
+ qaGroup.disabled=!student&&qaRole.value!=='Викладач / колега'?false:false;
+ qaGroup.placeholder=student?'2М':'—';
+ if(!student){qaGroup.value='';qaGroup.classList.remove('bad');qaErr.classList.remove('show')}});
+$('#sugRow').addEventListener('click',e=>{const b=e.target.closest('[data-sug]');if(!b)return;
+ const s=SUGS[+b.dataset.sug];if(!s)return;
+ $('#qaCat').value=s.cat;$('#qaText').value=s.text;$('#qaText').classList.remove('bad');qaErr.classList.remove('show');
+ $('#qaText').focus();toast('Шаблон підставлено у форму — доповніть і надішліть.',{type:'ok'});});
 qaList.addEventListener('click',e=>{const b=e.target.closest('[data-qdel]');if(!b)return;
  const idx=S.qa.findIndex(q=>q.id===b.dataset.qdel);if(idx<0)return;const item=S.qa[idx];
  S.qa.splice(idx,1);save();renderQA();
  toast('Питання видалено.',{type:'warn',action:{label:'Відновити',fn:()=>{S.qa.splice(Math.min(idx,S.qa.length),0,item);save();renderQA();toast('Питання відновлено.',{type:'ok'})}}});});
+qaClear.addEventListener('click',()=>{if(!S.qa.length)return;const snap=clone(S.qa),snapF=S.qaFilter;
+ S.qa=[];S.qaFilter='all';save();renderQA();
+ toast('Стрічку питань очищено — 0 записів.',{type:'warn',timeout:7000,action:{label:'Відновити',fn:()=>{S.qa=snap;S.qaFilter=snapF;save();renderQA();toast('Стрічку відновлено.',{type:'ok'})}}});});
 renderQA();
 
-/* ================= ОПИТУВАННЯ ================= */
-const pollOpts=$('#pollOpts'),pollChart=$('#pollChart'),pollTotal=$('#pollTotal'),pollReset=$('#pollReset');
-function renderPoll(){const v=S.poll.votes;const total=POLL.reduce((s,o)=>s+(v[o.id]||0),0);
+/* ================= ОПИТУВАННЯ (з нуля) ================= */
+const pollOpts=$('#pollOpts'),pollChart=$('#pollChart'),pollTotal=$('#pollTotal'),pollReset=$('#pollReset'),pollZero=$('#pollZero');
+function pollSum(){return POLL.reduce((s,o)=>s+(S.poll.votes[o.id]||0),0)}
+function renderPoll(){const v=S.poll.votes,total=pollSum();
  pollOpts.innerHTML=POLL.map(o=>'<button type="button" class="poll-opt'+(S.poll.my===o.id?' mine':'')+'" data-vote="'+o.id+'" aria-pressed="'+(S.poll.my===o.id)+'"><span class="p-ic" style="background:'+o.color+'">'+ic(o.icon)+'</span><span>'+o.label+'</span><span class="p-my">'+ic('star')+'Мій вибір</span></button>').join('');
- pollChart.innerHTML=POLL.map(o=>{const n=v[o.id]||0;const pct=total?Math.round(n/total*100):0;
+ let h=total===0?'<p class="poll-empty">'+ic('info')+'Голосів ще немає — лічильники на нулі. Оберіть варіант вище, і діаграма почне заповнюватися.</p>':'';
+ h+=POLL.map(o=>{const n=v[o.id]||0,pct=total?Math.round(n/total*100):0;
   return '<div class="poll-row"><div class="pr-top"><span>'+o.label+'</span><b class="num">'+n+'</b><span class="num">'+pct+'%</span></div><div class="pr-bar" role="img" aria-label="'+o.label+': '+n+' голосів, '+pct+'%"><i data-w="'+(total?Math.max(3,n/total*100):0)+'" style="background:linear-gradient(90deg,'+o.color+','+o.color+'CC)"></i></div></div>'}).join('');
+ pollChart.innerHTML=h;
  requestAnimationFrame(()=>requestAnimationFrame(()=>{$$('.pr-bar i',pollChart).forEach(b=>{b.style.width=b.dataset.w+'%'})}));
- tween(pollTotal,total,'');pollReset.hidden=!S.poll.my;}
+ tween(pollTotal,total,'');pollReset.hidden=!S.poll.my;pollZero.hidden=total===0;}
 pollOpts.addEventListener('click',e=>{const b=e.target.closest('[data-vote]');if(!b)return;const id=b.dataset.vote;
  if(S.poll.my===id){toast('Це вже ваш вибір. Оберіть інший варіант, щоб змінити голос.',{type:'warn'});return}
  if(S.poll.my)S.poll.votes[S.poll.my]=Math.max(0,(S.poll.votes[S.poll.my]||1)-1);
@@ -1681,20 +1949,29 @@ pollOpts.addEventListener('click',e=>{const b=e.target.closest('[data-vote]');if
 pollReset.addEventListener('click',()=>{if(!S.poll.my)return;
  S.poll.votes[S.poll.my]=Math.max(0,(S.poll.votes[S.poll.my]||1)-1);S.poll.my=null;save();renderPoll();
  toast('Ваш голос скасовано. Можна проголосувати знову.',{type:'warn'});});
+pollZero.addEventListener('click',()=>{const snap=clone(S.poll);if(pollSum()===0)return;
+ S.poll={votes:clone(ZERO_VOTES),my:null};save();renderPoll();
+ toast('Опитування обнулено — усі лічильники 0.',{type:'warn',timeout:7000,action:{label:'Відновити',fn:()=>{S.poll=snap;save();renderPoll();toast('Результати опитування відновлено.',{type:'ok'})}}});});
 renderPoll();
 
-/* ================= ДРУКОВА ПАМ'ЯТКА ================= */
+/* ================= ДРУКОВА ВЕРСІЯ ================= */
 function buildPrint(){const P=$('#printSheet');
  const ol=steps=>'<ol>'+steps.map(s=>'<li><b>'+s.t+'.</b> '+s.d+'</li>').join('')+'</ol>';
  let h='<p class="p-badge">Всеукраїнський конкурс „Педагогічний ОСКАР–2027“ · безпекова пам’ятка</p>'+
  '<h1>Безпечний освітній простір медичного коледжу</h1>'+
- '<p class="p-meta">КЗ СОР «Шосткинський фаховий медичний коледж» · Анікушин Роман Сергійович — викладач вищої категорії, інженер з ОП, відповідальний за ЦЗ · спеціальності: Медсестринство, Фармація · 2026–2027 н. р.</p>'+
+ '<p class="p-meta">КЗ СОР «Шосткинський фаховий медичний коледж» · Анікушин Роман Сергійович — викладач вищої категорії, інженер з ОП, відповідальний за ЦЗ · спеціальності: Медсестринство, Фармація · групи: 1М, 1Л, 2Ла, 2М, 2Лб, 2Фа, 2Фб · 2026–2027 н. р.</p>'+
  '<h2>Екстрені номери</h2><div class="p-numbers">'+
  '<div class="p-num"><b>101</b><span><b>ДСНС</b> — пожежа, аварія, руйнування, ВНП</span></div>'+
  '<div class="p-num"><b>102</b><span><b>Поліція</b> — підозрілі предмети й особи, загрози</span></div>'+
  '<div class="p-num"><b>103</b><span><b>Екстрена медична</b> — поранення, отруєння, гострі стани</span></div>'+
  '<div class="p-num"><b>112</b><span><b>Єдиний номер</b> — з мобільного навіть без SIM</span></div></div>'+
  '<p><b>Диспетчеру:</b> що сталося → адреса/орієнтири → скільки людей у небезпеці → ім’я і телефон. Не кладіть слухавку першим. Про ВНП дзвонити лише з безпечної відстані.</p>'+
+ '<h2>Перелік авторських інтерактивних вебресурсів</h2>'+
+ '<p>Систематизований перелік спеціалізованих інтерактивних вебресурсів з охорони праці, безпеки життєдіяльності та цивільного захисту, розроблених для КЗ СОР «Шосткинський фаховий медичний коледж», із прямими посиланнями та QR-кодами для миттєвого переходу зі смартфона.</p>'+
+ '<table class="p-res"><tr><th class="p-n">№</th><th>Назва та короткий опис вебресурсу</th><th>Електронна адреса (URL)</th><th class="p-qr">QR-код</th></tr>'+
+ EXT.map(r=>'<tr><td class="p-n">'+r.n+'</td><td><b>'+r.title+'</b><br>'+r.desc+'</td>'+
+  '<td><span class="p-url">'+esc(r.url)+'</span></td><td class="p-qr">'+QR.svg(r.url)+'</td></tr>').join('')+
+ '</table>'+
  '<h2>Алгоритм: «Повітряна тривога» на занятті (очно)</h2>'+ol(CHK.airOn)+
  '<h2>Алгоритм: «Повітряна тривога» (дистанційно)</h2>'+ol(CHK.airOff)+
  '<h2>Алгоритм: підозрілий або вибухонебезпечний предмет</h2>'+ol(CHK.mine)+
@@ -1727,18 +2004,17 @@ function onScroll(){if(scrollTick)return;scrollTick=true;requestAnimationFrame((
  progressBar.style.width=(max>0?Math.min(100,y/max*100):0)+'%';});}
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 function closeMenu(){mMenu.classList.remove('open');burger.setAttribute('aria-expanded','false')}
-burger.addEventListener('click',()=>{const open=mMenu.classList.toggle('open');burger.setAttribute('aria-expanded',String(open));});
+burger.addEventListener('click',()=>{const open=mMenu.classList.toggle('open');burger.setAttribute('aria-expanded',String(open))});
 mMenu.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});
 document.addEventListener('click',e=>{if(mMenu.classList.contains('open')&&!e.target.closest('#mMenu')&&!e.target.closest('#burger'))closeMenu()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
 const spyLinks=$$('[data-spy]');
-function setSpy(id){spyLinks.forEach(a=>a.classList.toggle('active',a.dataset.spy===id));}
+const setSpy=id=>spyLinks.forEach(a=>a.classList.toggle('active',a.dataset.spy===id));
 if('IntersectionObserver' in window){
  const spy=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)setSpy(en.target.id)})},{rootMargin:'-38% 0px -55% 0px'});
  ['model','briefings','simulator','reference','ecosystem'].forEach(id=>{const el=document.getElementById(id);if(el)spy.observe(el)});
- const heroSpy=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)setSpy('')})},{rootMargin:'-30% 0px -60% 0px'});
- heroSpy.observe($('#hero'));
- const rev=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');rev.unobserve(en.target)}})},{threshold:.12,rootMargin:'0px 0px -30px 0px'});
+ new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)setSpy('')})},{rootMargin:'-30% 0px -60% 0px'}).observe($('#hero'));
+ const rev=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');rev.unobserve(en.target)}})},{threshold:.1,rootMargin:'0px 0px -30px 0px'});
  $$('[data-reveal]').forEach(el=>rev.observe(el));
 }else{$$('[data-reveal]').forEach(el=>el.classList.add('in'))}
 spyLinks.forEach(a=>a.addEventListener('click',()=>setSpy(a.dataset.spy)));
